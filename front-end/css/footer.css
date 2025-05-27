@@ -1,0 +1,68 @@
+/* Fontes */
+@import url("https://fonts.googleapis.com/css2?family=Exo:ital,wght@0,100..900;1,100..900&display=swap");
+
+.font-exo-medium {
+  font-family: "Exo", sans-serif;
+  font-weight: 500;
+}
+
+@media (max-width: 550px) {
+  .brandToyotaFooter {
+    width: 7rem;
+  }
+}
+@media (min-width: 550px) {
+  .brandToyotaFooter {
+    width: 9rem;
+  }
+}
+@media (min-width: 768px) {
+  .brandToyotaFooter {
+    width: 10rem;
+  }
+}
+
+.slogan {
+  display: block;
+  object-fit: contain;
+  margin: 0;
+  padding: 0;
+}
+
+.brandIbamaFooter {
+  height: 8vh;
+}
+
+.ibamaTextFooter {
+  font-size: 1.1rem;
+}
+
+.copyright {
+  font-size: 90%;
+}
+
+.icons {
+  padding-left: 0.7rem;
+}
+
+footer i {
+  font-size: 1.2rem;
+  transition: transform 0.3s ease;
+}
+
+@media (max-width: 767.98px) {
+  footer .container {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+}
+
+.spanBottom{
+  margin-bottom: 2rem;
+}
+
+@media (max-width: 550px) {
+  .spanBottom{
+    padding: 1rem;
+  }
+}

@@ -16,5 +16,93 @@
   font-family: "exo";
   src: url(font-exo/Exo-VariableFont_wght.ttf) format("truetype");
 }
+@import url("https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,100..900;1,100..900&display=swap");
 
-/* Seu código vem aqui */
+.fontExo2 {
+  font-family: "Exo 2", sans-serif;
+}
+
+.fontExo2Medium {
+  font-family: "Exo 2", sans-serif;
+  font-weight: 500;
+}
+
+.fontExo {
+  font-family: "exo", sans-serif;
+}
+
+.green {
+  color: var(--green);
+}
+
+/* Barra de progresso */
+.step-progress {
+  position: relative;
+  padding-left: 45px;
+  list-style: none;
+}
+.step-progress::before {
+  display: inline-block;
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 24px;
+  width: 10px;
+  height: 100%;
+  border-left: 2px solid #000000;
+}
+.step-progress-item {
+  position: relative;
+  counter-increment: list;
+  padding-top: 10px;
+  padding-left: 15px;
+}
+.step-progress-item:not(:last-child) {
+  padding-bottom: 50px;
+}
+.step-progress-item::before {
+  display: inline-block;
+  content: "";
+  position: absolute;
+  left: -21px;
+  height: 100%;
+  width: 10px;
+}
+.step-progress-item::after {
+  content: "";
+  display: inline-block;
+  position: absolute;
+  top: 0;
+  left: -38px;
+  width: 32px;
+  height: 32px;
+  border: 2px solid #000000;
+  border-radius: 50%;
+  background-color: #fff;
+}
+.step-progress-item.is-done::after {
+  background-image: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAYAAAByDd+UAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAEYSURBVHgB7dQ9a8JAGMDxJ0m1UGiHTi106ODSbiUc/RiltLtfQgRxEcRFfEFxEAe/g84iOigiiIvgopsKgm+oKJrkYsRFzYuJnk73X3KBIz/uSQgAjUa7QQzcMBZVEktUjovbtdaGOyAXi0oxadUbAGO3yco91twEZNph/THIMuD1cPyn92wS8z7AxPn8v+kMZeBKJzzA5BOYEcjw+XDjKxesKmvOLNY4gemDDoddmMw+pOkC8YVIRwNVjdEMpg+2WuL9+6sXMJaE0fRFQbt7qKV3dpzRR8N915PuZbvnB5blbM9P/Zov+4YCv4LVMZoFVSj3+ADSbHHWycyCKvQSzEoKmvLwxSj+TLt+gNwPwzDm6Eqj0ci0ASPLumeM3iuZAAAAAElFTkSuQmCC);
+  font-size: 20px;
+  color: #fff;
+  text-align: center;
+  border: 2px solid var(--green);
+}
+
+.step-progress-item.current::after {
+  background-image: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAA8AAAAPCAYAAAA71pVKAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAH2SURBVHgBlZLNaxNBFMDfe7sNJqkkiknRRlAIKIa228aDoJWCoFCw+IV4VKLoTT2oF5tuisUKfh31UPoHCFX8RPEg6sFDW/sBKtKCYLSaILR0s8ZkZ54zaqG2pDS/w87uzvvNm/dmEBSxWMwP/8hms0U1cNP9bmZPAhICGuQ67z8dnTjfdwfmgfqxbfS27U5Odel3Ruoc35++ZD3oeSzL5WGlrjNC/mPejAu+aBgGd5zB/2RNw4At1QfOybCAyJ6W+NqTHR+ZgccP2qbOQ3pi6+ub6hewr25VBiqQfzo8MXbAJlUCNj+7InRiil89fqiUm4Zvt+5tHtx+2l5RH30JS+B++NwgnJ+YfH6tDa2HPQ76fcG3u84hLBPryWUpi6UcsScC3myhH6qhLB6p7dcRS9Unhi/VuJLFkEoKJpoEREZzNTICxYAkkFomh6bRXo1srPSn0DAKZK6pPSLcIsZ7TySWElpeXG/VY2hn40Zv2gF38mtKdxgtdW7S/QVj+9JUSW66m+msia6m0vcfXTWREA61nkUdzCO7LxgsJDQO2CLcZm2otIASbX3DtPi39nkkX93gcn4GzHAtiNlCn+rHFJpmcmTvxXadmZm7dVxg03r7TSKVWXQx4r2nDgcT9f3gyYAKBn0aox3pP+VFtkSCc3H5d3nnN1vWxEqmxAM6AAAAAElFTkSuQmCC);
+  background-size: 17px 17px;
+  background-repeat: no-repeat;
+  background-position: center;
+  width: 32px;
+  height: 32px;
+  top: 0;
+  left: -38px;
+  font-size: 14px;
+  text-align: center;
+  color: var(--green);
+  border: 2px solid var(--green);
+  background-color: white;
+}
+.step-progress p {
+  display: block;
+}

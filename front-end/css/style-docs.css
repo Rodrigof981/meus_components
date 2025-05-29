@@ -18,3 +18,23 @@
 }
 
 /* Seu código vem aqui */
+
+@media (max-width: 768px) {
+ #documentsContainer {
+  padding-left: 2px;
+  padding-right: 2px;
+} 
+#inputFileContainer{
+  width: 100%;
+}
+}
+
+@media (min-width: 768px) {
+ #documentsContainer {
+  padding-left: 20vw;
+  padding-right: 20vw;
+}
+#inputFileContainer{
+  width: 25vw;
+}
+}

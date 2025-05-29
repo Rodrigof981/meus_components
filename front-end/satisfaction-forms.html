@@ -10,6 +10,10 @@
       integrity="sha384-DQvkBjpPgn7RC31MCQoOeC9TI2kdqa4+BSgNMNj8v77fdC77Kj5zpWFTJaaAoMbC"
       crossorigin="anonymous"
     />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
     <link rel="stylesheet" href="css/style-forms.css" />
     <link rel="stylesheet" href="css/global.css" />
   </head>
@@ -127,7 +131,50 @@
       </div>
     </nav>
 
-    <!-- Seu código vem aqui -->
+    <div class="text-center pt-4">
+      <p class="fs-2 fw-bold">Formulário de satisfação</p>
+    </div>
+
+    <!-- Formulário -->
+    <div
+      class="container d-flex flex-column justify-content-center align-items-center mt-3 w-100"
+    >
+      <form class="gap-1 formulario">
+        <div class="mb-3">
+          <label class="form-label">Pergunta?</label>
+          <input
+            type="text"
+            class="form-control"
+            id="inputP1"
+            placeholder="Resposta"
+            required
+          />
+        </div>
+        <div class="mb-3">
+          <label class="form-label">Pergunta?</label>
+          <input type="range" class="form-range" min="0" max="5" />
+        </div>
+        <div class="mb-3">
+          <label class="form-label">Pergunta?</label>
+          <input type="range" class="form-range" min="0" max="5" />
+        </div>
+
+        <div class="mb-3">
+          <label class="form-label">Pergunta?</label>
+          <input type="range" class="form-range" min="0" max="5" />
+        </div>
+
+        <div class="mb-3 form-check mt-4 d-flex align-items-center">
+          <input type="checkbox" class="form-check-input" id="exampleCheck1" />
+          <label class="form-check-label" for="exampleCheck1"
+            >Permito a análise dos meus dados</label
+          >
+        </div>
+        <div class="d-flex justify-content-center mb-5 mt-4">
+          <button type="button" class="btn fw-semibold">Enviar</button>
+        </div>
+      </form>
+    </div>
 
     <!-- Rodapé -->
     <footer class="d-flex flex-wrap bg-black mt-auto">

@@ -27,27 +27,79 @@ body {
 }
 
 .tit {
-    margin-bottom: -0.2rem;
-    color: var(--dark-gray);
+  margin-bottom: -0.2rem;
+  color: var(--dark-gray);
 }
 
 @media (max-width: 550px) {
-    .texto {
-      font-size: 1rem;
-    }
-    .logo{
-        width: 120px;
-        height: auto;
-    }
+  .texto {
+    font-size: 1rem;
   }
-
-.btn{
-    background-color: var(--dark-gray);
-    color: var(--white);
-    width: 12rem;
+  .logo {
+    width: 120px;
+    height: auto;
+  }
 }
 
-.btn:hover{
-    background-color: var(--red);
-    color: var(--white);
+.btn {
+  background-color: var(--dark-gray);
+  color: var(--white);
+  width: 12rem;
+}
+
+.btn:hover {
+  background-color: var(--red);
+  color: var(--white);
+}
+
+.formulario {
+  width: 30%;
+}
+@media (max-width: 991px) {
+  .formulario {
+    width: 50%;
+  }
+}
+@media (max-width: 591px) {
+  .formulario {
+    width: 70%;
+    margin-top: -1.5rem;
+  }
+}
+
+form label {
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: var(--dark-gray);
+}
+
+form input {
+  height: 3.5rem;
+  border-radius: 0 !important;
+  border-color: var(--gray) !important;
+  background-color: var(--light-gray) !important;
+}
+
+.formulario input:focus,
+.formulario .form-control:focus {
+  box-shadow: none;
+  outline: none;
+  border-color: var(--dark-gray) !important;
+}
+
+.formulario .form-check-input {
+  width: 22px;
+  height: 22px;
+  margin-right: 8px;
+}
+
+.formulario .form-check-input:checked {
+  background-color: var(--green) !important;
+}
+
+.formulario .form-check-label {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--dark-gray);
+  margin-top: 0.5rem;
 }

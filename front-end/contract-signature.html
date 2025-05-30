@@ -1,201 +1,161 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Assinatura do contrato</title>
-    <link
-      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.4/dist/css/bootstrap.min.css"
-      rel="stylesheet"
-      integrity="sha384-DQvkBjpPgn7RC31MCQoOeC9TI2kdqa4+BSgNMNj8v77fdC77Kj5zpWFTJaaAoMbC"
-      crossorigin="anonymous"
-    />
-    <link rel="stylesheet" href="css/style-cs.css" />
-    <link rel="stylesheet" href="css/global.css" />
-  </head>
-  <body class="d-flex flex-column min-vh-100">
-    <!-- Navbar -->
-    <nav class="navbar navbar-expand-lg border-bottom">
-      <div class="container-fluid">
-        <!-- Hambúrguer (aparece só no mobile) -->
-        <button
-          class="navbar-toggler d-lg-none"
-          type="button"
-          data-bs-toggle="offcanvas"
-          data-bs-target="#offcanvasNavbar"
-          aria-controls="offcanvasNavbar"
-        >
-          <span class="navbar-toggler-icon"></span>
-        </button>
 
-        <!-- Logo (sempre visível) -->
-        <a class="navbar-brand ms-5" href="homepage-customer.html">
-          <img
-            src="img/toyota_preto.png"
-            alt="Logo Toyota"
-            width="110"
-            height="25"
-          />
-        </a>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Assinatura do contrato</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.4/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-DQvkBjpPgn7RC31MCQoOeC9TI2kdqa4+BSgNMNj8v77fdC77Kj5zpWFTJaaAoMbC" crossorigin="anonymous" />
+  <link rel="stylesheet" href="css/style-cs.css" />
+  <link rel="stylesheet" href="css/global.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
 
-        <!-- Navbar normal (desktop) -->
-        <div
-          class="collapse navbar-collapse d-none d-lg-flex"
-          id="navbarSupportedContent"
-        >
-          <ul class="navbar-nav mx-auto">
+<body class="d-flex flex-column min-vh-100">
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg border-bottom">
+    <div class="container-fluid">
+      <!-- Hambúrguer (aparece só no mobile) -->
+      <button class="navbar-toggler d-lg-none" type="button" data-bs-toggle="offcanvas"
+        data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Logo (sempre visível) -->
+      <a class="navbar-brand ms-5" href="homepage-customer.html">
+        <img src="img/toyota_preto.png" alt="Logo Toyota" width="110" height="25" />
+      </a>
+
+      <!-- Navbar normal (desktop) -->
+      <div class="collapse navbar-collapse d-none d-lg-flex" id="navbarSupportedContent">
+        <ul class="navbar-nav mx-auto">
+          <li class="nav-item">
+            <a class="nav-link" href="homepage-customer.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="documents.html">Documentos</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="payment.html">Pagamento</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="configuration.html">Configurações</a>
+          </li>
+        </ul>
+        <span class="navbar-text me-5">Bem-vindo(a) Jane Doe</span>
+      </div>
+
+      <!-- Offcanvas Menu (aparece no mobile) -->
+      <div class="offcanvas offcanvas-start d-lg-none" tabindex="-1" id="offcanvasNavbar"
+        aria-labelledby="offcanvasNavbarLabel">
+        <div class="offcanvas-header">
+          <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas" aria-label="Close">
+            <img src="img/icon-close.png" alt="Fechar" width="20" height="20" />
+          </button>
+        </div>
+        <div class="offcanvas-body text-center">
+          <!-- Foto do perfil -->
+          <img src="img/exemplo-perfil.png" alt="Foto de perfil" class="rounded-circle mb-2" width="100" />
+          <h5>Jane Doe</h5>
+
+          <ul class="navbar-nav justify-content-center flex-grow-1">
             <li class="nav-item">
-              <a class="nav-link" href="homepage-customer.html">Home</a>
+              <a class="nav-link" href="homepage-customer.html">
+                <img class="icon" src="img/icon-home.png" alt="Home" />
+                Home
+              </a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="documents.html">Documentos</a>
+              <a class="nav-link" href="documents.html">
+                <img class="icon" src="img/icon-doc.png" alt="Documentos" />
+                Documentos
+              </a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="payment.html">Pagamento</a>
+              <a class="nav-link" href="payment.html">
+                <img class="icon" src="img/icon-wallet.png" alt="Pagamento" />
+                Pagamento
+              </a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="configuration.html">Configurações</a>
+              <a class="nav-link" href="configuration.html">
+                <img class="icon" src="img/icon-config.png" alt="Configurações" />
+                Configurações
+              </a>
             </li>
           </ul>
-          <span class="navbar-text me-5">Bem-vindo(a) Jane Doe</span>
-        </div>
-
-        <!-- Offcanvas Menu (aparece no mobile) -->
-        <div
-          class="offcanvas offcanvas-start d-lg-none"
-          tabindex="-1"
-          id="offcanvasNavbar"
-          aria-labelledby="offcanvasNavbarLabel"
-        >
-          <div class="offcanvas-header">
-            <button
-              type="button"
-              class="btn-close text-reset"
-              data-bs-dismiss="offcanvas"
-              aria-label="Close"
-            >
-              <img
-                src="img/icon-close.png"
-                alt="Fechar"
-                width="20"
-                height="20"
-              />
-            </button>
-          </div>
-          <div class="offcanvas-body text-center">
-            <!-- Foto do perfil -->
-            <img
-              src="img/exemplo-perfil.png"
-              alt="Foto de perfil"
-              class="rounded-circle mb-2"
-              width="100"
-            />
-            <h5>Jane Doe</h5>
-
-            <ul class="navbar-nav justify-content-center flex-grow-1">
-              <li class="nav-item">
-                <a class="nav-link" href="homepage-customer.html">
-                  <img class="icon" src="img/icon-home.png" alt="Home" />
-                  Home
-                </a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="documents.html">
-                  <img class="icon" src="img/icon-doc.png" alt="Documentos" />
-                  Documentos
-                </a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="payment.html">
-                  <img class="icon" src="img/icon-wallet.png" alt="Pagamento" />
-                  Pagamento
-                </a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="configuration.html">
-                  <img
-                    class="icon"
-                    src="img/icon-config.png"
-                    alt="Configurações"
-                  />
-                  Configurações
-                </a>
-              </li>
-            </ul>
-          </div>
         </div>
       </div>
-    </nav>
+    </div>
+  </nav>
 
-    <!-- Seu código vem aqui -->
+  <!-- Seu código vem aqui -->
+  <div class="container" id="documentContainer">
+    <div class="d-flex justify-content-center mb-5">
+      <h2 class="fs-1"><strong>Assinatura do contrato</strong></h1>
+    </div>
 
-    <!-- Rodapé -->
-    <footer class="d-flex flex-wrap bg-black mt-auto">
-      <!-- Slogan Toyota (aparece só no desktop) -->
-      <img
-        src="img/slogan-toyota.png"
-        alt="Slogan da Toyota"
-        class="slogan w-100 d-none d-md-block py-0"
-        aria-hidden="true"
-      />
+    <div class="card-body" id="cardBody">
+      <div class="row">
+        <object data="pdf/contrato-exemplo.pdf" class="d-flex justify-content-center" id="pdfViewer"
+          type="application/pdf">
+          <a href="pdf/contrato-exemplo.pdf" target="_blank" id="linkPdfViewer">Baixe o arquivo PDF</a>
+        </object>
+      </div>
+    </div>
 
-      <div
-        class="container d-flex flex-column flex-md-row justify-content-start justify-content-md-center align-items-start align-items-md-center gap-4 gap-md-5"
-      >
-        <!-- Logo Toyota -->
-        <a
-          href="https://www.toyota.com.br/"
-          class="text-decoration-none mt-5 mt-md-0 mx-4 mx-md-0"
-          aria-label="Bootstrap"
-        >
-          <img
-            src="img/nome-toyota-branco.png"
-            alt="Logo da Toyota"
-            class="brandToyotaFooter"
-            aria-hidden="true"
-        /></a>
+    <div class="d-flex justify-content-center mt-5 px-5" style="width: 100%;">
+      <button class="btn mx-5 rounded-3 fs-4" type="submit" id="submitButton">
+        <strong>
+          Assinar
+        </strong>
+      </button>
+    </div>
 
-        <!-- Redes sociais -->
-        <div class="d-flex gap-5 mx-4 mx-md-0 icons">
-          <a href="https://www.instagram.com/toyotadobrasil/"
-            ><i class="fa-brands fa-instagram text-white"></i
-          ></a>
-          <a href="https://www.facebook.com/ToyotaDoBrasil"
-            ><i class="fa-brands fa-facebook-f text-white"></i
-          ></a>
-          <a href="https://www.youtube.com/user/toyotabrasil"
-            ><i class="fa-brands fa-youtube text-white"></i
-          ></a>
-          <a href="https://www.linkedin.com/company/toyota-do-brasil"
-            ><i class="fa-brands fa-linkedin-in text-white"></i
-          ></a>
-        </div>
+  </div>
+  </div>
 
-        <!-- Logo Ibama -->
-        <div class="d-flex align-items-center gap-2">
-          <img
-            src="img/ibama-logo.png"
-            alt="Logo do Ibama"
-            class="bi ps-4 brandIbamaFooter"
-            aria-hidden="true"
-          />
-          <span class="text-white ibamaTextFooter">
-            Desacelere. Seu bem maior é a vida
-          </span>
-        </div>
+  <!-- Rodapé -->
+  <footer class="d-flex flex-wrap bg-black mt-auto">
+    <!-- Slogan Toyota (aparece só no desktop) -->
+    <img src="img/slogan-toyota.png" alt="Slogan da Toyota" class="slogan w-100 d-none d-md-block py-0"
+      aria-hidden="true" />
+
+    <div
+      class="container d-flex flex-column flex-md-row justify-content-start justify-content-md-center align-items-start align-items-md-center gap-4 gap-md-5">
+      <!-- Logo Toyota -->
+      <a href="https://www.toyota.com.br/" class="text-decoration-none mt-5 mt-md-0 mx-4 mx-md-0"
+        aria-label="Bootstrap">
+        <img src="img/nome-toyota-branco.png" alt="Logo da Toyota" class="brandToyotaFooter" aria-hidden="true" /></a>
+
+      <!-- Redes sociais -->
+      <div class="d-flex gap-5 mx-4 mx-md-0 icons">
+        <a href="https://www.instagram.com/toyotadobrasil/"><i class="fa-brands fa-instagram text-white"></i></a>
+        <a href="https://www.facebook.com/ToyotaDoBrasil"><i class="fa-brands fa-facebook-f text-white"></i></a>
+        <a href="https://www.youtube.com/user/toyotabrasil"><i class="fa-brands fa-youtube text-white"></i></a>
+        <a href="https://www.linkedin.com/company/toyota-do-brasil"><i
+            class="fa-brands fa-linkedin-in text-white"></i></a>
       </div>
 
-      <span
-        class="w-100 text-center justify-content-center mt-4 spanBottom text-white font-exo-medium copyright mx-4 mx-md-0"
-      >
-        Copyright &copy; 2025 - All Rights Reserved - Toyota Motor Corporation
-      </span>
-    </footer>
+      <!-- Logo Ibama -->
+      <div class="d-flex align-items-center gap-2">
+        <img src="img/ibama-logo.png" alt="Logo do Ibama" class="bi ps-4 brandIbamaFooter" aria-hidden="true" />
+        <span class="text-white ibamaTextFooter">
+          Desacelere. Seu bem maior é a vida
+        </span>
+      </div>
+    </div>
 
-    <script
-      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.4/dist/js/bootstrap.bundle.min.js"
-      integrity="sha384-YUe2LzesAfftltw+PEaao2tjU/QATaW/rOitAq67e0CT0Zi2VVRL0oC4+gAaeBKu"
-      crossorigin="anonymous"
-    ></script>
-  </body>
+    <span
+      class="w-100 text-center justify-content-center mt-4 spanBottom text-white font-exo-medium copyright mx-4 mx-md-0">
+      Copyright &copy; 2025 - All Rights Reserved - Toyota Motor Corporation
+    </span>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.4/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-YUe2LzesAfftltw+PEaao2tjU/QATaW/rOitAq67e0CT0Zi2VVRL0oC4+gAaeBKu" crossorigin="anonymous">
+    </script>
+</body>
+
 </html>

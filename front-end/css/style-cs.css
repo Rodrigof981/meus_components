@@ -18,3 +18,37 @@
 }
 
 /* Seu código vem aqui */
+@media (max-width: 767px) {
+ #documentContainer {
+  padding-left: 2rem;
+  padding-right: 2rem;
+} 
+}
+
+@media (min-width: 768px) {
+ #documentContainer {
+  padding-left: 10vw;
+  padding-right: 10vw;
+}
+}
+
+#submitButton{
+  background-color: #D92027; 
+  color: white; 
+  width: 40%;
+  height: 60px;
+  margin-bottom: 2rem;
+}
+ 
+#cardBody{
+  width: 100%;
+}
+
+#pdfViewer {
+  width: 100%;
+  height: 600px;
+}
+
+#linkPdfViewer {
+  height: fit-content;
+}

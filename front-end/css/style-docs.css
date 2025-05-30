@@ -19,7 +19,7 @@
 
 /* Seu código vem aqui */
 
-@media (max-width: 768px) {
+@media (max-width: 767px) {
  #documentsContainer {
   padding-left: 2px;
   padding-right: 2px;
@@ -31,10 +31,37 @@
 
 @media (min-width: 768px) {
  #documentsContainer {
-  padding-left: 20vw;
-  padding-right: 20vw;
+  padding-left: 15vw;
+  padding-right: 15vw;
 }
 #inputFileContainer{
   width: 25vw;
 }
+}
+
+#icon{
+  height: 30px;
+}
+
+#card{
+  background-color: #F2F2F2;
+}
+
+#cardBody{
+  width: 100%;
+}
+
+#inputFileLabelRg, #inputFileLabelCpf, #inputFileLabelCnh, #inputFileLabelCr, #inputFileLabelCa {
+  background-color: #313131;
+}
+
+#verifyInputFileRg, #verifyInputFileCpf, #verifyInputFileCnh, #verifyInputFileCr, #verifyInputFileCa {
+  background-color: #F2F2F2;
+}
+
+#submitButton{
+  background-color: #D92027; 
+  color: white; 
+  width: 250px;
+  height: 60px;
 }

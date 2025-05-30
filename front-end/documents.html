@@ -94,98 +94,91 @@
     <div class="d-flex justify-content-center mb-4">
       <h2>Documentos Enviados</h1>
     </div>
-    <div class="d-flex p-5 card align-items-start border-0" style="background-color: #F2F2F2;">
-      <div class="card-body" style="width: 100%;">
+
+    <div class="d-flex p-5 card align-items-start border-0" id="card">
+      <div class="card-body" id="cardBody">
         <form>
+
           <div class="justify-content-start row" id="inputFileContainer">
             <h4>
-              <img class="icon me-1" src="img/icon-file-lines.png" style="height: 30px;" />
+              <img class="icon me-1" src="img/icon-file-lines.png" id="icon" />
               Registro Geral (RG)
             </h4>
             <div class="input-group">
-              <label class="btn btn-dark rounded" id="inputFileLabelRg" for="inputFileRg"
-                style="background-color: #313131;">Escolher arquivo</label>
+              <label class="btn btn-dark rounded" id="inputFileLabelRg" for="inputFileRg">Escolher arquivo</label>
               <input type="file" class="form-control d-none" id="inputFileRg">
             </div>
-            <span id="verifyInputFileRg" class="form-control border-0 border-start-0 d-md-block"
-              style="background-color: #F2F2F2;">Nenhum arquivo
+            <span id="verifyInputFileRg" class="form-control border-0 border-start-0 d-md-block">Nenhum arquivo
               escolhido
             </span>
           </div>
 
           <div class="justify-content-start row mt-4" id="inputFileContainer">
             <h4>
-              <img class="icon me-1" src="img/icon-file-lines.png" style="height: 30px;" />
+              <img class="icon me-1" src="img/icon-file-lines.png" id="icon" />
               Cadastro de Pessoa Física (CPF)
             </h4>
             <div class="input-group">
-              <label class="btn btn-dark rounded" id="inputFileLabelCpf" for="inputFileCpf"
-                style="background-color: #313131;">Escolher
-                arquivo</label>
+              <label class="btn btn-dark rounded" id="inputFileLabelCpf" for="inputFileCpf">Escolher
+                arquivo
+              </label>
               <input type="file" class="form-control d-none" id="inputFileCpf">
             </div>
-            <span id="verifyInputFileCpf" class="form-control border-0 border-start-0 d-md-block"
-              style="background-color: #F2F2F2;">Nenhum arquivo
+            <span id="verifyInputFileCpf" class="form-control border-0 border-start-0 d-md-block">Nenhum arquivo
               escolhido
             </span>
           </div>
 
           <div class="justify-content-start row mt-4" id="inputFileContainer">
             <h4>
-              <img class="icon me-1" src="img/icon-file-lines.png" style="height: 30px;" />
+              <img class="icon me-1" src="img/icon-file-lines.png" id="icon" />
               Comprovante de residência
             </h4>
             <div class="input-group">
-              <label class="btn btn-dark rounded" id="inputFileLabelCr" for="inputFileCr"
-                style="background-color: #313131;">Escolher
-                arquivo</label>
+              <label class="btn btn-dark rounded" id="inputFileLabelCr" for="inputFileCr">Escolher
+                arquivo
+              </label>
               <input type="file" class="form-control d-none" id="inputFileCr">
             </div>
-            <span id="verifyInputFileCr" class="form-control border-0 border-start-0 d-md-block"
-              style="background-color: #F2F2F2;">Nenhum arquivo
+            <span id="verifyInputFileCr" class="form-control border-0 border-start-0 d-md-block">Nenhum arquivo
               escolhido
             </span>
           </div>
 
           <div class="justify-content-start row mt-4" id="inputFileContainer">
             <h4>
-              <img class="icon me-1" src="img/icon-file-lines.png" style="height: 30px;" />
+              <img class="icon me-1" src="img/icon-file-lines.png" id="icon" />
               Carteira Nacional de Habilitação (CNH)
             </h4>
             <div class="input-group">
-              <label class="btn btn-dark rounded" id="inputFileLabelCnh" for="inputFileCnh"
-                style="background-color: #313131;">Escolher
-                arquivo</label>
+              <label class="btn btn-dark rounded" id="inputFileLabelCnh" for="inputFileCnh">
+                Escolher arquivo
+              </label>
               <input type="file" class="form-control d-none" id="inputFileCnh">
             </div>
-            <span id="verifyInputFileCnh" class="form-control border-0 border-start-0 d-md-block"
-              style="background-color: #F2F2F2;">Nenhum arquivo
+            <span id="verifyInputFileCnh" class="form-control border-0 border-start-0 d-md-block">Nenhum arquivo
               escolhido
             </span>
-
           </div>
 
           <div class="justify-content-start row mt-4" id="inputFileContainer">
             <h4>
-              <img class="icon me-1" src="img/icon-file-lines.png" style="height: 30px;" />
+              <img class="icon me-1" src="img/icon-file-lines.png" id="icon" />
               Contrato assinado
             </h4>
             <div class="input-group">
-              <label class="btn btn-dark rounded" id="inputFileLabelCa" for="inputFileCa"
-                style="background-color: #313131;">Escolher
-                arquivo</label>
+              <label class="btn btn-dark rounded" id="inputFileLabelCa" for="inputFileCa">Escolher
+                arquivo
+              </label>
               <input type="file" class="form-control d-none" id="inputFileCa">
-
             </div>
-            <span id="verifyInputFileCa" class="form-control border-0 border-start-0 d-md-block"
-              style="background-color: #F2F2F2;">Nenhum arquivo
+            <span id="verifyInputFileCa" class="form-control border-0 border-start-0 d-md-block">Nenhum arquivo
               escolhido
             </span>
           </div>
 
-          <div class="d-flex justify-content-center mt-5 px-5" style="width: 100%;">
-            <button class="btn mx-5 rounded-3" type="submit"
-              style="background-color: #D92027; color: white; width: 50%;">
+          <div class="d-flex justify-content-center mt-5 px-5">
+            <button class="btn rounded-3 fs-4" type="submit" id="submitButton">
               <strong>
                 Salvar
               </strong>

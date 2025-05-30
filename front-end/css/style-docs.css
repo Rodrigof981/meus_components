@@ -24,8 +24,14 @@
   padding-left: 2px;
   padding-right: 2px;
 } 
+
 #inputFileContainer{
-  width: 100%;
+  width: fit-content;
+  padding: 0.5rem;
+}
+
+#card {
+  margin: 2rem;
 }
 }
 
@@ -35,7 +41,7 @@
   padding-right: 15vw;
 }
 #inputFileContainer{
-  width: 25vw;
+  width: 100%;
 }
 }
 

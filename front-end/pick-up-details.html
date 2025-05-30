@@ -10,6 +10,10 @@
       integrity="sha384-DQvkBjpPgn7RC31MCQoOeC9TI2kdqa4+BSgNMNj8v77fdC77Kj5zpWFTJaaAoMbC"
       crossorigin="anonymous"
     />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
     <link rel="stylesheet" href="css/style-pick-up.css" />
     <link rel="stylesheet" href="css/global.css" />
   </head>
@@ -134,7 +138,7 @@
     <div class="container">
       <div class="row">
         <div class="col-md">
-          <div class="d-flex justify-content-center align-items-center pt-4">
+          <div class="d-flex justify-content-center align-items-center pt-2 pt-md-0">
             <img
               src="img/carro.png"
               alt="Seu carro Toyota"
@@ -143,15 +147,50 @@
             />
           </div>
         </div>
-        <div class="col-md">
-          <div class="">
-            <p class="fs-5 fw-bold">Dados Pessoais:</p>
-            <p class="mb-1"><div class="fw-bolder mb-0">Concessionária:</div> Toyota Ramires Sorocaba</p>
-            <p class="mb-1"><div class="fw-bolder mb-0">Vendedor:</div> John Doe</p>
-            <p class="mb-1"><div class="fw-bolder mb-0">Data:</div> 29/08/2025</p>
-            <a href="#" class="text-dark">Documentos enviados &gt;</a>
+        <div class="col-md mt-4 mt-md-5 padding-text px-md-0">
+          <p class="fs-5 fw-bold">Agendamento para retirada</p>
+          <div class="text-top">
+            <p class="mb-1">
+              <span class="fw-bolder mb-0">Concessionária:</span> <a href="#" class="text-decoration-underline linkToyota">Toyota Ramires
+              Sorocaba</a>
+            </p>
+            <p class="mb-1">
+              <span class="fw-bolder mb-0">Vendedor:</span> John Doe
+            </p>
+            <p class="mb-1 date-top">
+              <span class="fw-bolder mb-0">Data:</span>
+              <span class="date-wrapper">
+                <input
+                  type="date"
+                  value="2025-08-29"
+                  class="custom-date-input"
+                >
+                <i
+                  class="fa-regular fa-calendar-check calendar-icon"
+                ></i>
+              </input>
+              </span>
+            </p>
           </div>
         </div>
+      </div>
+    </div>
+    <div class="container">
+      <p class="fs-5 fw-bold padding-title">Local de retirada</p>
+      <div class="d-flex justify-content-center align-items-center">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3659.627200406539!2d-47.432153026282776!3d-23.47390815838208!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94cf601c5b2c8405%3A0x609fd3f1a45f9a9c!2sToyota%20Ramires%20Sorocaba!5e0!3m2!1spt-BR!2sbr!4v1748556762868!5m2!1spt-BR!2sbr"
+          class="maps border border-0 mt-md-3"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+        ></iframe>
+      </div>
+      <div class="d-flex mb-4 mt-3 mt-md-4 padding-adress">
+        <p>
+          <span class="fw-bolder">Endereço:</span> Avenida Darcí Carvalho
+          Dafferner, 301 - Alto da Boa Vista - Sorocaba-SP
+        </p>
       </div>
     </div>
 

@@ -17,9 +17,6 @@
   src: url(font-exo/Exo-VariableFont_wght.ttf) format("truetype");
 }
 
-<<<<<<< HEAD
-/* Seu código vem aqui */
-=======
 /* Estilos gerais */
 body {
   font-family: "exo", sans-serif;
@@ -30,36 +27,38 @@ body {
 }
 
 .logo {
-    width: 150px;
-    height: auto;
-    margin-bottom: -1rem;
+  width: 150px;
+  height: auto;
+  margin-bottom: -1rem;
 }
 
 .tit {
-    margin-bottom: -0.2rem;
+  margin-bottom: -0.2rem;
 }
 .texto {
-      font-size: 1.5rem;
-    }
+  font-size: 1.5rem;
+}
 
 @media (max-width: 550px) {
-    .texto {
-      font-size: 1rem;
-    }
-    .logo{
-        width: 120px;
-        height: auto;
-    }
+  .texto {
+    font-size: 1rem;
   }
+  .logo {
+    width: 120px;
+    height: auto;
+  }
+}
 
-.btn{
-    background-color: var(--dark-gray);
-    color: var(--white);
-    width: 12rem;
+.btn {
+  background-color: var(--dark-gray);
+  color: var(--white);
+  width: 12rem;
 }
 
 .btn:hover{
     background-color: var(--red);
     color: var(--white);
+.btn:hover {
+  background-color: var(--red);
+  color: var(--white);
 }
->>>>>>> 67023b0d4d97c477ce40720262e388dc2bbc2b4b

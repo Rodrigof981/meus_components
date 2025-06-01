@@ -17,6 +17,9 @@
   src: url(font-exo/Exo-VariableFont_wght.ttf) format("truetype");
 }
 
+<<<<<<< HEAD
+/* Seu código vem aqui */
+=======
 /* Estilos gerais */
 body {
   font-family: "exo", sans-serif;
@@ -59,3 +62,4 @@ body {
     background-color: var(--red);
     color: var(--white);
 }
+>>>>>>> 67023b0d4d97c477ce40720262e388dc2bbc2b4b

@@ -13,6 +13,7 @@
     <link rel="stylesheet" href="css/style-tf.css" />
     <link rel="stylesheet" href="css/global.css" />
   </head>
+
   <body class="d-flex flex-column min-vh-100">
     <!-- Navbar -->
     <nav class="navbar navbar-expand-lg border-bottom">
@@ -127,7 +128,187 @@
       </div>
     </nav>
 
-    <!-- Seu código vem aqui -->
+    <!-- Corpo Principal -->
+
+    <div class="container">
+      <div class="title">Ficha técnica</div>
+
+      <div class="row mb-4">
+        <div class="col-md-6">
+          <div
+            class="car-image-wrapper d-flex align-items-center justify-content-center w-100"
+          >
+            <img
+              src="img/carro_novo.png"
+              alt="Imagem Veículo"
+              class="img-fluid d-md-block p-3"
+            />
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="accordion" id="accordionExample">
+            <!-- Personalização -->
+            <div class="accordion-item mt-3">
+              <h2 class="accordion-header" id="headingOne">
+                <button
+                  class="accordion-button collapsed"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#collapseOne"
+                  aria-expanded="false"
+                  aria-controls="collapseOne"
+                >
+                  <i class="bi bi-car-front fs-3 me-2"></i>
+                  <b>Personalização</b>
+                </button>
+              </h2>
+              <div
+                id="collapseOne"
+                class="accordion-collapse collapse"
+                aria-labelledby="headingOne"
+                data-bs-parent="#accordionExample"
+              >
+                <div class="accordion-body">
+                  <strong>Modelo:</strong> Corolla Altis Premium<br />
+                  <strong>Versão:</strong> Maio de 2025<br />
+                  <strong>Cor:</strong> Preto Eclipse
+                </div>
+              </div>
+            </div>
+
+            <!-- Performance -->
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="headingTwo">
+                <button
+                  class="accordion-button collapsed"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#collapseTwo"
+                  aria-expanded="false"
+                  aria-controls="collapseTwo"
+                >
+                  <i class="bi bi-speedometer2 fs-3 me-2"></i>
+                  <b>Performance</b>
+                </button>
+              </h2>
+              <div
+                id="collapseTwo"
+                class="accordion-collapse collapse"
+                aria-labelledby="headingTwo"
+                data-bs-parent="#accordionExample"
+              >
+                <div class="accordion-body">
+                  O Corolla Altis Premium 2025 conta com motor 2.0L Dynamic
+                  Force de 177 cv, aliado a uma transmissão CVT de 10 marchas
+                  simuladas. O sistema proporciona respostas rápidas, baixo
+                  consumo e excelente desempenho urbano e rodoviário, com foco
+                  em eficiência energética e dirigibilidade.
+                </div>
+              </div>
+            </div>
+
+            <!-- Segurança -->
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="headingThree">
+                <button
+                  class="accordion-button collapsed"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#collapseThree"
+                  aria-expanded="false"
+                  aria-controls="collapseThree"
+                >
+                  <i class="bi bi-shield-lock fs-3 me-2"></i>
+                  <b>Segurança</b>
+                </button>
+              </h2>
+              <div
+                id="collapseThree"
+                class="accordion-collapse collapse"
+                aria-labelledby="headingThree"
+                data-bs-parent="#accordionExample"
+              >
+                <div class="accordion-body">
+                  Equipado com o pacote Toyota Safety Sense, o modelo traz
+                  recursos avançados como controle adaptativo de cruzeiro,
+                  alerta de colisão com frenagem automática, assistente de
+                  permanência em faixa e 7 airbags. Além disso, conta com
+                  controle de estabilidade e tração, e estrutura reforçada com
+                  deformação programada.
+                </div>
+              </div>
+            </div>
+
+            <!-- Tecnologia -->
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="headingFour">
+                <button
+                  class="accordion-button collapsed"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#collapseFour"
+                  aria-expanded="false"
+                  aria-controls="collapseFour"
+                >
+                  <i class="bi bi-broadcast fs-3 me-2"></i>
+                  <b>Tecnologia</b>
+                </button>
+              </h2>
+              <div
+                id="collapseFour"
+                class="accordion-collapse collapse"
+                aria-labelledby="headingFour"
+                data-bs-parent="#accordionExample"
+              >
+                <div class="accordion-body">
+                  O sistema multimídia com tela de 9” sensível ao toque oferece
+                  conectividade total via Android Auto e Apple CarPlay. Conta
+                  com carregador sem fio por indução, chave presencial com
+                  partida por botão, painel digital personalizável e
+                  ar-condicionado digital com função automática dual zone.
+                </div>
+              </div>
+            </div>
+
+            <!-- Design -->
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="headingFive">
+                <button
+                  class="accordion-button collapsed"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#collapseFive"
+                  aria-expanded="false"
+                  aria-controls="collapseFive"
+                >
+                  <i class="bi bi-pencil-square fs-3 me-2"></i>
+                  <b>Design</b>
+                </button>
+              </h2>
+              <div
+                id="collapseFive"
+                class="accordion-collapse collapse"
+                aria-labelledby="headingFive"
+                data-bs-parent="#accordionExample"
+              >
+                <div class="accordion-body">
+                  Com linhas sofisticadas e acabamento premium, o Corolla Altis
+                  Premium se destaca pela grade frontal cromada, rodas de liga
+                  leve aro 17” e detalhes em preto brilhante. O interior conta
+                  com bancos revestidos em couro, painel com acabamento em
+                  soft-touch e iluminação ambiente elegante.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="text-center">
+        <button class="btn btn-custom">Conferir ficha oficial</button>
+      </div>
+      <br />
+    </div>
 
     <!-- Rodapé -->
     <footer class="d-flex flex-wrap bg-black mt-auto">
@@ -197,5 +378,9 @@
       integrity="sha384-YUe2LzesAfftltw+PEaao2tjU/QATaW/rOitAq67e0CT0Zi2VVRL0oC4+gAaeBKu"
       crossorigin="anonymous"
     ></script>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css"
+      rel="stylesheet"
+    />
   </body>
 </html>

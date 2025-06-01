@@ -27,35 +27,35 @@ body {
 }
 
 .logo {
-    width: 150px;
-    height: auto;
-    margin-bottom: -1rem;
+  width: 150px;
+  height: auto;
+  margin-bottom: -1rem;
 }
 
 .tit {
-    margin-bottom: -0.2rem;
+  margin-bottom: -0.2rem;
 }
 .texto {
-      font-size: 1.5rem;
-    }
-
-@media (max-width: 550px) {
-    .texto {
-      font-size: 1rem;
-    }
-    .logo{
-        width: 120px;
-        height: auto;
-    }
-  }
-
-.btn{
-    background-color: var(--dark-gray);
-    color: var(--white);
-    width: 12rem;
+  font-size: 1.5rem;
 }
 
-.btn:hover{
-    background-color: var(--red);
-    color: var(--white);
+@media (max-width: 550px) {
+  .texto {
+    font-size: 1rem;
+  }
+  .logo {
+    width: 120px;
+    height: auto;
+  }
+}
+
+.btn {
+  background-color: var(--dark-gray);
+  color: var(--white);
+  width: 12rem;
+}
+
+.btn:hover {
+  background-color: var(--red);
+  color: var(--white);
 }

@@ -18,3 +18,61 @@
 }
 
 /* Seu código vem aqui */
+.carousel-container {
+  max-width: 700px; /* pode ajustar para 600px, 800px, etc */
+  width: 100%;
+}
+
+.descricao-container {
+  max-width: 1150px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+.descricao-texto {
+  font-family: 'Exo', sans-serif;
+  font-size: 22px;
+  font-weight: 400;
+  line-height: 1.6;
+  text-align: justify;
+  color: #212529;
+}
+
+.titulo-exo {
+  font-family: 'Exo', sans-serif;
+  font-size: 36px;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.subtitulo-exo {
+  font-family: 'Exo', sans-serif;
+  font-size: 28px;
+  font-weight: 700;
+  text-align: center;
+  margin-top: 40px;
+  margin-bottom: 20px;
+}
+
+.conteudo-limitado {
+  padding-left: 145px;
+  padding-right: 145px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+@media (max-width: 992px) {
+  .conteudo-limitado {
+    padding-left: 40px;
+    padding-right: 40px;
+  }
+}
+
+@media (max-width: 576px) {
+  .conteudo-limitado {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+}
+

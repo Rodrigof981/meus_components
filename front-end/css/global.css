@@ -69,6 +69,7 @@ h5 {
   box-shadow: none;
 }
 
+
 /* Estilização do footer */
 @import url("https://fonts.googleapis.com/css2?family=Exo:ital,wght@0,100..900;1,100..900&display=swap");
 
@@ -128,12 +129,12 @@ footer i {
   }
 }
 
-.spanBottom {
+.spanBottom{
   margin-bottom: 2rem;
 }
 
 @media (max-width: 550px) {
-  .spanBottom {
+  .spanBottom{
     padding: 1rem;
   }
 }

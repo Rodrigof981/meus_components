@@ -1,0 +1,8 @@
+# Checar https://help.github.com/articles/ignoring-files/ para saber mais.
+
+# Ignorar arquivos de ambiente com variáveis sensíveis
+.env
+
+# Ignorar arquivos de build (caso use algum compilador)
+build/
+dist/

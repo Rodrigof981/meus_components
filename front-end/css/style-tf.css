@@ -39,7 +39,6 @@ body {
   align-items: center;
   font-size: 1.2rem;
   margin-bottom: 30px;
-
 }
 
 .accordion-button::after {
@@ -50,16 +49,22 @@ body {
   background-color: #d71920;
   color: white;
   font-weight: bold;
-  width: 90%;
+  width: 25%;
   font-size: 16px;
   padding: 12px;
   margin-top: 10px;
+  margin-bottom: 10px;
   border-radius: 8px;
+}
+
+.btn-custom:hover {
+  background-color: var(--green);
+  filter: none;
 }
 
 .accordion-item {
   background-color: #f2f2f2;
-  border: 2px solid #B0B0B0;
+  border: 2px solid #b0b0b0;
   margin-right: auto;
 }
 
@@ -71,18 +76,18 @@ body {
 }
 
 .accordion-button:not(.collapsed) {
-  background-color: #A9A9A9;
+  background-color: #a9a9a9;
   color: #000;
 }
 
 .accordion-button:focus {
   box-shadow: none;
-  border-color: #A9A9A9;
+  border-color: #a9a9a9;
 }
 
 .accordion-body {
   background-color: #f2f2f2;
-  border-top: 1px solid #B0B0B0;
+  border-top: 1px solid #b0b0b0;
 }
 
 .accordion-body:not(.collapsed) {
@@ -112,12 +117,10 @@ body {
     max-width: 100%;
     height: auto;
     display: block;
-    
   }
 
   .accordion-button {
     font-size: 18px;
-    
   }
 
   .accordion-body {
@@ -140,8 +143,7 @@ body {
 
 /* Correção entre 768px e 991px */
 @media (min-width: 768px) and (max-width: 991px) {
-  
-    .title {
+  .title {
     font-size: 24px;
     margin: 20px 0;
   }
@@ -170,7 +172,7 @@ body {
   }
 
   .btn-custom {
-    width: 90%;
+    width: 30%;
     font-size: 16px;
     padding: 12px;
     margin-top: 10px;
@@ -181,6 +183,4 @@ body {
     margin-left: 20px;
     margin-right: 20px;
   }
-  }
-
-
+}

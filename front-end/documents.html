@@ -1,201 +1,244 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Documentos</title>
-    <link
-      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.4/dist/css/bootstrap.min.css"
-      rel="stylesheet"
-      integrity="sha384-DQvkBjpPgn7RC31MCQoOeC9TI2kdqa4+BSgNMNj8v77fdC77Kj5zpWFTJaaAoMbC"
-      crossorigin="anonymous"
-    />
-    <link rel="stylesheet" href="css/style-docs.css" />
-    <link rel="stylesheet" href="css/global.css" />
-  </head>
-  <body class="d-flex flex-column min-vh-100">
-    <!-- Navbar -->
-    <nav class="navbar navbar-expand-lg border-bottom">
-      <div class="container-fluid">
-        <!-- Hambúrguer (aparece só no mobile) -->
-        <button
-          class="navbar-toggler d-lg-none"
-          type="button"
-          data-bs-toggle="offcanvas"
-          data-bs-target="#offcanvasNavbar"
-          aria-controls="offcanvasNavbar"
-        >
-          <span class="navbar-toggler-icon"></span>
-        </button>
 
-        <!-- Logo (sempre visível) -->
-        <a class="navbar-brand ms-5" href="homepage-customer.html">
-          <img
-            src="img/toyota_preto.png"
-            alt="Logo Toyota"
-            width="110"
-            height="25"
-          />
-        </a>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Documentos</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.4/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-DQvkBjpPgn7RC31MCQoOeC9TI2kdqa4+BSgNMNj8v77fdC77Kj5zpWFTJaaAoMbC" crossorigin="anonymous" />
+  <link rel="stylesheet" href="css/style-docs.css" />
+  <link rel="stylesheet" href="css/global.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
 
-        <!-- Navbar normal (desktop) -->
-        <div
-          class="collapse navbar-collapse d-none d-lg-flex"
-          id="navbarSupportedContent"
-        >
-          <ul class="navbar-nav mx-auto">
+<body class="d-flex flex-column min-vh-100">
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg border-bottom">
+    <div class="container-fluid">
+      <!-- Hambúrguer (aparece só no mobile) -->
+      <button class="navbar-toggler d-lg-none" type="button" data-bs-toggle="offcanvas"
+        data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Logo (sempre visível) -->
+      <a class="navbar-brand ms-5" href="homepage-customer.html">
+        <img src="img/toyota_preto.png" alt="Logo Toyota" width="110" height="25" />
+      </a>
+
+      <!-- Navbar normal (desktop) -->
+      <div class="collapse navbar-collapse d-none d-lg-flex" id="navbarSupportedContent">
+        <ul class="navbar-nav mx-auto">
+          <li class="nav-item">
+            <a class="nav-link" href="homepage-customer.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="documents.html">Documentos</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="payment.html">Pagamento</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="configuration.html">Configurações</a>
+          </li>
+        </ul>
+        <span class="navbar-text me-5">Bem-vindo(a) Jane Doe</span>
+      </div>
+
+      <!-- Offcanvas Menu (aparece no mobile) -->
+      <div class="offcanvas offcanvas-start d-lg-none" tabindex="-1" id="offcanvasNavbar"
+        aria-labelledby="offcanvasNavbarLabel">
+        <div class="offcanvas-header">
+          <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas" aria-label="Close">
+            <img src="img/icon-close.png" alt="Fechar" width="20" height="20" />
+          </button>
+        </div>
+        <div class="offcanvas-body text-center">
+          <!-- Foto do perfil -->
+          <img src="img/exemplo-perfil.png" alt="Foto de perfil" class="rounded-circle mb-2" width="100" />
+          <h5>Jane Doe</h5>
+
+          <ul class="navbar-nav justify-content-center flex-grow-1">
             <li class="nav-item">
-              <a class="nav-link" href="homepage-customer.html">Home</a>
+              <a class="nav-link" href="homepage-customer.html">
+                <img class="icon" src="img/icon-home.png" alt="Home" />
+                Home
+              </a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="documents.html">Documentos</a>
+              <a class="nav-link active" href="documents.html">
+                <img class="icon" src="img/icon-doc.png" alt="Documentos" />
+                Documentos
+              </a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="payment.html">Pagamento</a>
+              <a class="nav-link" href="payment.html">
+                <img class="icon" src="img/icon-wallet.png" alt="Pagamento" />
+                Pagamento
+              </a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="configuration.html">Configurações</a>
+              <a class="nav-link" href="configuration.html">
+                <img class="icon" src="img/icon-config.png" alt="Configurações" />
+                Configurações
+              </a>
             </li>
           </ul>
-          <span class="navbar-text me-5">Bem-vindo(a) Jane Doe</span>
-        </div>
-
-        <!-- Offcanvas Menu (aparece no mobile) -->
-        <div
-          class="offcanvas offcanvas-start d-lg-none"
-          tabindex="-1"
-          id="offcanvasNavbar"
-          aria-labelledby="offcanvasNavbarLabel"
-        >
-          <div class="offcanvas-header">
-            <button
-              type="button"
-              class="btn-close text-reset"
-              data-bs-dismiss="offcanvas"
-              aria-label="Close"
-            >
-              <img
-                src="img/icon-close.png"
-                alt="Fechar"
-                width="20"
-                height="20"
-              />
-            </button>
-          </div>
-          <div class="offcanvas-body text-center">
-            <!-- Foto do perfil -->
-            <img
-              src="img/exemplo-perfil.png"
-              alt="Foto de perfil"
-              class="rounded-circle mb-2"
-              width="100"
-            />
-            <h5>Jane Doe</h5>
-
-            <ul class="navbar-nav justify-content-center flex-grow-1">
-              <li class="nav-item">
-                <a class="nav-link" href="homepage-customer.html">
-                  <img class="icon" src="img/icon-home.png" alt="Home" />
-                  Home
-                </a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link active" href="documents.html">
-                  <img class="icon" src="img/icon-doc.png" alt="Documentos" />
-                  Documentos
-                </a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="payment.html">
-                  <img class="icon" src="img/icon-wallet.png" alt="Pagamento" />
-                  Pagamento
-                </a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="configuration.html">
-                  <img
-                    class="icon"
-                    src="img/icon-config.png"
-                    alt="Configurações"
-                  />
-                  Configurações
-                </a>
-              </li>
-            </ul>
-          </div>
         </div>
       </div>
-    </nav>
+    </div>
+  </nav>
 
-    <!-- Seu código vem aqui -->
+  <!-- Seu código vem aqui -->
+  <div class="container my-5" id="documentsContainer">
+    <div class="d-flex justify-content-center mb-4">
+      <h2>Documentos Enviados</h1>
+    </div>
 
-    <!-- Rodapé -->
-    <footer class="d-flex flex-wrap bg-black mt-auto">
-      <!-- Slogan Toyota (aparece só no desktop) -->
-      <img
-        src="img/slogan-toyota.png"
-        alt="Slogan da Toyota"
-        class="slogan w-100 d-none d-md-block py-0"
-        aria-hidden="true"
-      />
+    <div class="d-flex p-5 card align-items-start border-0" id="card">
+      <div class="card-body" id="cardBody">
+        <form>
+          <div class="justify-content-start p-1 row gap-4" id="inputFileContainer">
+          </div>
 
-      <div
-        class="container d-flex flex-column flex-md-row justify-content-start justify-content-md-center align-items-start align-items-md-center gap-4 gap-md-5"
-      >
-        <!-- Logo Toyota -->
-        <a
-          href="https://www.toyota.com.br/"
-          class="text-decoration-none mt-5 mt-md-0 mx-4 mx-md-0"
-          aria-label="Bootstrap"
-        >
-          <img
-            src="img/nome-toyota-branco.png"
-            alt="Logo da Toyota"
-            class="brandToyotaFooter"
-            aria-hidden="true"
-        /></a>
-
-        <!-- Redes sociais -->
-        <div class="d-flex gap-5 mx-4 mx-md-0 icons">
-          <a href="https://www.instagram.com/toyotadobrasil/"
-            ><i class="fa-brands fa-instagram text-white"></i
-          ></a>
-          <a href="https://www.facebook.com/ToyotaDoBrasil"
-            ><i class="fa-brands fa-facebook-f text-white"></i
-          ></a>
-          <a href="https://www.youtube.com/user/toyotabrasil"
-            ><i class="fa-brands fa-youtube text-white"></i
-          ></a>
-          <a href="https://www.linkedin.com/company/toyota-do-brasil"
-            ><i class="fa-brands fa-linkedin-in text-white"></i
-          ></a>
-        </div>
-
-        <!-- Logo Ibama -->
-        <div class="d-flex align-items-center gap-2">
-          <img
-            src="img/ibama-logo.png"
-            alt="Logo do Ibama"
-            class="bi ps-4 brandIbamaFooter"
-            aria-hidden="true"
-          />
-          <span class="text-white ibamaTextFooter">
-            Desacelere. Seu bem maior é a vida
-          </span>
-        </div>
+          <div class="d-flex justify-content-center mt-5 px-5" id="submitButtonContainer">
+          </div>
+        </form>
       </div>
 
-      <span
-        class="w-100 text-center justify-content-center mt-4 spanBottom text-white font-exo-medium copyright mx-4 mx-md-0"
-      >
-        Copyright &copy; 2025 - All Rights Reserved - Toyota Motor Corporation
-      </span>
-    </footer>
+    </div>
+  </div>
+  </div>
 
-    <script
-      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.4/dist/js/bootstrap.bundle.min.js"
-      integrity="sha384-YUe2LzesAfftltw+PEaao2tjU/QATaW/rOitAq67e0CT0Zi2VVRL0oC4+gAaeBKu"
-      crossorigin="anonymous"
-    ></script>
-  </body>
+  <!-- Rodapé -->
+  <footer class="d-flex flex-wrap bg-black mt-auto">
+    <!-- Slogan Toyota (aparece só no desktop) -->
+    <img src="img/slogan-toyota.png" alt="Slogan da Toyota" class="slogan w-100 d-none d-md-block py-0"
+      aria-hidden="true" />
+
+    <div
+      class="container d-flex flex-column flex-md-row justify-content-start justify-content-md-center align-items-start align-items-md-center gap-4 gap-md-5">
+      <!-- Logo Toyota -->
+      <a href="https://www.toyota.com.br/" class="text-decoration-none mt-5 mt-md-0 mx-4 mx-md-0"
+        aria-label="Bootstrap">
+        <img src="img/nome-toyota-branco.png" alt="Logo da Toyota" class="brandToyotaFooter" aria-hidden="true" /></a>
+
+      <!-- Redes sociais -->
+      <div class="d-flex gap-5 mx-4 mx-md-0 icons">
+        <a href="https://www.instagram.com/toyotadobrasil/"><i class="fa-brands fa-instagram text-white"></i></a>
+        <a href="https://www.facebook.com/ToyotaDoBrasil"><i class="fa-brands fa-facebook-f text-white"></i></a>
+        <a href="https://www.youtube.com/user/toyotabrasil"><i class="fa-brands fa-youtube text-white"></i></a>
+        <a href="https://www.linkedin.com/company/toyota-do-brasil"><i
+            class="fa-brands fa-linkedin-in text-white"></i></a>
+      </div>
+
+      <!-- Logo Ibama -->
+      <div class="d-flex align-items-center gap-2">
+        <img src="img/ibama-logo.png" alt="Logo do Ibama" class="bi ps-4 brandIbamaFooter" aria-hidden="true" />
+        <span class="text-white ibamaTextFooter">
+          Desacelere. Seu bem maior é a vida
+        </span>
+      </div>
+    </div>
+
+    <span
+      class="w-100 text-center justify-content-center mt-4 spanBottom text-white font-exo-medium copyright mx-4 mx-md-0">
+      Copyright &copy; 2025 - All Rights Reserved - Toyota Motor Corporation
+    </span>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.4/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-YUe2LzesAfftltw+PEaao2tjU/QATaW/rOitAq67e0CT0Zi2VVRL0oC4+gAaeBKu"
+    crossorigin="anonymous"></script>
+</body>
+
+<script>
+  const inputFiles = [
+    { id: 'Rg', label: 'Registro Geral (RG)' },
+    { id: 'Cpf', label: 'Cadastro de Pessoa Física (CPF)' },
+    { id: 'Cr', label: 'Comprovante de residência' },
+    { id: 'Cnh', label: 'Carteira Nacional de Habilitação (CNH)' },
+    { id: 'Ca', label: 'Contrato assinado' }
+  ];
+
+  function renderInputs() {
+    const inputFileContainer = document.getElementById('inputFileContainer');
+    inputFiles.forEach(file => {
+
+      const row = document.createElement('div');
+      row.className = 'justify-content-start row ';
+      row.id = `inputFileRow${file.id}`;
+
+      const header = document.createElement('h4');
+      header.innerHTML = `<img class="icon me-1" src="img/icon-file-lines.png" id="icon" /> ${file.label}`;
+      row.appendChild(header);
+
+      const inputGroup = document.createElement('div');
+      inputGroup.className = 'input-group';
+
+      const label = document.createElement('label');
+      label.className = 'btn btn-dark rounded';
+      label.id = `inputFileLabel${file.id}`;
+      label.setAttribute('for', `inputFile${file.id}`);
+      label.textContent = 'Escolher arquivo';
+      inputGroup.appendChild(label);
+
+      const input = document.createElement('input');
+      input.type = 'file';
+      input.className = 'form-control d-none';
+      input.id = `inputFile${file.id}`;
+      inputGroup.appendChild(input);
+
+      const span = document.createElement('span');
+      span.id = `verifyInputFile${file.id}`;
+      span.className = 'form-control border-0 border-start-0 d-md-block';
+      span.textContent = 'Nenhum arquivo escolhido';
+
+      row.appendChild(inputGroup);
+      row.appendChild(span);
+
+      inputFileContainer.appendChild(row);
+    });
+
+    const submitButtonContainer = document.getElementById('submitButtonContainer');
+    submitButtonContainer.innerHTML = '';
+
+    const button = document.createElement('button');
+    button.className = 'btn rounded-3 fs-4';
+    button.type = 'button';
+    button.id = 'submitButton';
+    button.innerHTML = '<strong>Salvar</strong>';
+
+    submitButtonContainer.appendChild(button);
+  }
+
+  function setupFileInput(inputId, labelId, verifyId) {
+    const fileInput = document.getElementById(inputId);
+    const fileLabel = document.getElementById(labelId);
+    const verifySpan = document.getElementById(verifyId);
+
+    if (fileInput && fileLabel && verifySpan) {
+      fileInput.addEventListener('change', function () {
+        let fileName = this.files[0] ? this.files[0].name : 'Nenhum arquivo escolhido';
+        fileLabel.textContent = fileName;
+        if (fileName !== 'Nenhum arquivo escolhido') {
+          verifySpan.classList.add('d-none');
+        } else {
+          verifySpan.classList.remove('d-none');
+          verifySpan.textContent = 'Nenhum arquivo escolhido';
+        }
+      });
+    } else {
+      console.error(`Elementos com IDs ${inputId}, ${labelId} ou ${verifyId} não encontrados.`);
+    }
+  }
+
+  renderInputs();
+
+  inputFiles.forEach(inputFile => {
+    setupFileInput(`inputFile${inputFile.id}`, `inputFileLabel${inputFile.id}`, `verifyInputFile${inputFile.id}`);
+  });
+</script>
+
 </html>

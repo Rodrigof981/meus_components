@@ -30,14 +30,6 @@
 }
 
 /* Personalização */
-
-@media (min-width: 768px) {
-  .carImg {
-    width: 70%;
-    padding-top: 10%;
-  }
-}
-
 .green {
   color: var(--green);
 }
@@ -113,35 +105,86 @@ input[type="date"]::-webkit-clear-button {
   width: 80%;
   height: 30vh;
 }
+
 .padding-title {
   padding-left: 1.7rem;
   padding-top: 0.7rem;
 }
-.padding-adress {
-  padding: 0 2.5rem 0 2.5rem;
+
+@media (max-width: 767px) {
+  .carImg {
+    width: 70%;
+  }
+  .text-top {
+    margin-top: 0%;
+  }
+  .padding-address {
+    padding-left: 0.5rem;
+    padding-top: 0.5rem;
+  }
 }
+
 @media (min-width: 768px) {
-  .maps {
-    height: 62vh;
+  .carImg {
+    width: 80%;
+    margin-top: 3rem;
   }
   .padding-title {
+    margin-left: 0.5rem;
+    margin-top: 0.5rem;
     padding-left: 5.7rem;
-    padding-top: 3.5rem;
-  }
-  .padding-adress {
-    padding-left: 10rem;
+    padding-top: 3rem;
   }
 }
-@media (min-width: 1200px) {
-  .padding-adress {
-    padding-left: 15rem;
-  }
-}
-@media (min-height: 1000px) {
+
+@media (min-width: 769px) {
   .maps {
-    height: 22vh;
+    height: 28vh;
+    width: 87%;
   }
-  .padding-adress {
-    padding-left: 6rem;
+  .padding-title {
+    margin-left: 0rem;
+    margin-top: 0.5rem;
+    padding-left: 2.5rem;
+    padding-top: 0rem;
+  }
+}
+
+@media (min-width: 992px) {
+  .maps {
+    height: 28vh;
+    width: 87%;
+  }
+  .padding-title {
+    margin-left: 0rem;
+    margin-top: 2rem;
+    padding-left: 3.5rem;
+    padding-top: 0rem;
+  }
+}
+
+@media (min-width: 1200px) {
+  .carImg {
+    width: 70%;
+  }
+  .text-top {
+    margin-top: 0%;
+  }
+  .padding-text {
+    padding-top: 2rem;
+  }
+  .maps {
+    height: 50vh;
+    width: 90%;
+  }
+  .padding-title {
+    margin-left: 0rem;
+    margin-top: 3rem;
+    padding-left: 4rem;
+    padding-top: 0rem;
+  }
+  .padding-address {
+    padding-left: 0rem;
+    padding-top: 0.5rem;
   }
 }

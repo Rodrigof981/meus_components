@@ -10,6 +10,10 @@
       integrity="sha384-DQvkBjpPgn7RC31MCQoOeC9TI2kdqa4+BSgNMNj8v77fdC77Kj5zpWFTJaaAoMbC"
       crossorigin="anonymous"
     />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
     <link rel="stylesheet" href="css/style-details.css" />
     <link rel="stylesheet" href="css/global.css" />
   </head>
@@ -128,16 +132,16 @@
     </nav>
 
     <!--  CAR ASSEMBLY DETAILS -->
-    <main class="my-5">
+    <main class="my-4">
       <div class="container-fluid px-0">
         <!-- Título principal -->
         <h2 class="titulo-exo">Montagem</h2>
 
         <!-- Texto descritivo -->
-        <div class="descricao-container mt-5">
-          <p class="descricao-texto mt-4">
+        <div class="descricao-container mt-4">
+          <p class="descricao-texto">
             Com um takt time de
-            <span class="text-danger text-decoration-none fw-semibold"
+            <span class="dec text-decoration-none fw-semibold"
               >1 minuto e 8 segundos</span
             >
             o seu Toyota é montado passando pela colocação de rodas, espelhos e
@@ -151,65 +155,44 @@
           <h3 class="subtitulo-exo">Imagens reais de aplicação</h3>
 
           <!-- Linha com imagens -->
-          <div class="row justify-content-center g-4 mt-4">
-            <div class="col-md-4 col-sm-6">
+          <div class="row justify-content-center images g-3 mt-3">
+            <div class="col-md-4 col-sm-6 center-img">
               <img
                 src="img/presentation1.png"
-                class="img-fluid rounded"
+                class="img-fluid"
                 alt="Linha de montagem 1"
               />
             </div>
-            <div class="col-md-4 col-sm-6">
+            <div class="col-md-4 col-sm-6 center-img">
               <img
                 src="img/montagem.png"
-                class="img-fluid rounded"
+                class="img-fluid"
                 alt="Linha de montagem 2"
               />
             </div>
-            <div class="col-md-4 col-sm-6">
+            <div class="col-md-4 col-sm-6 center-img">
               <img
                 src="img/presentation3.png"
-                class="img-fluid rounded"
+                class="img-fluid"
                 alt="Linha de montagem 3"
               />
             </div>
           </div>
 
-          <!-- Botões do carousel -->
-          <button
-            class="carousel-control-prev"
-            type="button"
-            data-bs-target="#carouselImagens"
-            data-bs-slide="prev"
-          >
-            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-            <span class="visually-hidden">Anterior</span>
-          </button>
-          <button
-            class="carousel-control-next"
-            type="button"
-            data-bs-target="#carouselImagens"
-            data-bs-slide="next"
-          >
-            <span class="carousel-control-next-icon" aria-hidden="true"></span>
-            <span class="visually-hidden">Próximo</span>
-          </button>
-
           <!-- Vídeo ilustrativo -->
-          <h3 class="subtitulo-exo">Saiba mais sobre o processo</h3>
+          <h3 class="subtitulo-exo mt-5">Saiba mais sobre o processo</h3>
 
-          <div class="d-flex justify-content-center mt-4">
-            <div class="position-relative">
+          <div class="d-flex justify-content-center mt-4 mb-4">
+            <div class="position-relative center-img1">
               <img
                 src="img/Imagem-ilustrativa-TPS.png"
-                class="img-fluid rounded"
+                class="img-fluid rounded-1"
                 alt="Vídeo sobre o processo"
               />
               <img
                 src="img/icon _Play.png"
-                class="position-absolute top-50 start-50 translate-middle"
+                class="position-absolute top-50 start-50 translate-middle play"
                 alt="Play"
-                width="60"
               />
             </div>
           </div>

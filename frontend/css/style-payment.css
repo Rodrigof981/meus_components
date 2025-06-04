@@ -40,105 +40,44 @@
   color: var(--black);
 }
 .bloco {
-  width: 40%;
-  margin-left: 4.5rem;
-  margin-top: -18rem;
+  width: 90%;
+  max-width: 600px;
 }
 .bloco1 {
   background-color: var(--light-gray);
   border-radius: 5px;
+  width: 90%;
+  max-width: 600px;
   margin-bottom: 1rem;
-  width: 35%;
-  margin-left: 7rem;
+}
+.bloco2 {
+  width: 90%;
+  max-width: 600px;
 }
 .porcentage {
   color: var(--dark-gray);
 }
 
-@media (max-width: 767px) {
-  .bloco {
-    width: 90%;
-    margin-left: 0.6rem;
-    margin-top: 0rem;
-  }
+@media (max-width: 820px) {
+  .bloco,
   .bloco1 {
-    background-color: var(--white);
-    border-radius: 5px;
-    margin-bottom: 1rem;
     width: 90%;
-    margin-left: 1rem;
-    margin-top: -1rem !important;
+    margin-left: auto;
+    margin-right: auto;
   }
-  .carro{
-    width: 15.5rem;
-    margin-top: -0.5rem;
+  .bloco2 {
+    width: 90%;
   }
 }
 
-@media (min-width: 768px) {
-  .bloco {
-    width: 90%;
-    margin-left: 1rem;
-    margin-top: 0rem;
-  }
+@media (min-width: 821px) {
+  .bloco,
   .bloco1 {
-    background-color: var(--white);
-    border-radius: 5px;
-    margin-bottom: 1rem;
-    width: 90%;
-    margin-left: 1rem;
-    margin-top: -1rem !important;
-  }
-  .carro{
-    width: 19rem;
-    margin-top: -0.5rem;
-  }
-}
-
-@media (min-width: 1024px) {
-  .bloco {
     width: 40%;
-    margin-left: 4.5rem;
-    margin-top: -18rem;
+    max-width: none;
+    margin-bottom: 0;
   }
-  .bloco1 {
-    background-color: var(--light-gray);
-    border-radius: 5px;
-    margin-bottom: 0rem;
-    width: 35%;
-    margin-left: 5rem;
-    margin-top: 1rem !important;
-  }
-  .carro{
-    width: 25rem;
-    margin-top: -10rem;
-  }
-}
-
-@media (min-width: 1200px) {
-  .bloco {
-    width: 45%;
-    margin-left: 2rem;
-    margin-top: -7rem;
-  }
-}
-
-@media (min-width: 1400px) {
-  .bloco {
-    width: 45%;
-    margin-left: 2rem;
-    margin-top: -7rem;
-  }
-  .bloco1 {
-    background-color: var(--light-gray);
-    border-radius: 5px;
-    margin-bottom: 0rem;
-    width: 37%;
-    margin-left: 7rem;
-    margin-top: 1rem !important;
-  }
-  .carro{
-    width: 30rem;
-    margin-top: 0rem;
+  .bloco2 {
+    width: 40%;
   }
 }

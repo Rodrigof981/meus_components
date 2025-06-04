@@ -18,56 +18,79 @@
 }
 
 /* Seu código vem aqui */
+body {
+  font-family: "Exo", sans-serif !important;
+  background-color: var(--white);
+  color: var(--black);
+  margin: 0;
+  padding: 0;
+}
 
 @media (max-width: 767px) {
- #documentsContainer {
-  padding-left: 2px;
-  padding-right: 2px;
-} 
+  #inputFileContainer {
+    width: fit-content;
+    padding: 0.5rem;
+  }
 
-#inputFileContainer{
-  width: fit-content;
-  padding: 0.5rem;
-}
-
-#card {
-  margin: 2rem;
-}
+  #card {
+    margin-left: 2rem;
+    margin-right: 2rem;
+    margin-bottom: 2rem;
+  }
 }
 
 @media (min-width: 768px) {
- #documentsContainer {
-  padding-left: 15vw;
-  padding-right: 15vw;
-}
-#inputFileContainer{
-  width: 100%;
-}
+  #documentsContainer {
+    padding-left: 15vw;
+    padding-right: 15vw;
+  }
+  #inputFileContainer {
+    width: 100%;
+  }
 }
 
-#icon{
+#icon {
   height: 30px;
 }
 
-#card{
-  background-color: #F2F2F2;
+#card {
+  background-color: #f2f2f2;
 }
 
-#cardBody{
+#cardBody {
   width: 100%;
 }
 
-#inputFileLabelRg, #inputFileLabelCpf, #inputFileLabelCnh, #inputFileLabelCr, #inputFileLabelCa {
+#inputFileLabelRg,
+#inputFileLabelCpf,
+#inputFileLabelCnh,
+#inputFileLabelCr,
+#inputFileLabelCa {
   background-color: #313131;
 }
 
-#verifyInputFileRg, #verifyInputFileCpf, #verifyInputFileCnh, #verifyInputFileCr, #verifyInputFileCa {
-  background-color: #F2F2F2;
+#verifyInputFileRg,
+#verifyInputFileCpf,
+#verifyInputFileCnh,
+#verifyInputFileCr,
+#verifyInputFileCa {
+  background-color: #f2f2f2;
 }
 
-#submitButton{
-  background-color: #D92027; 
-  color: white; 
-  width: 250px;
-  height: 60px;
+#submitButton {
+  background-color: #d92027;
+  color: white;
+  width: 12rem;
+}
+
+.titulo-exo {
+  font-family: "Exo", sans-serif;
+  font-size: calc(1.325rem + 0.9vw) !important;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+#inputFileContainer h4 {
+  font-weight: 600;
 }

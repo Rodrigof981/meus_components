@@ -30,6 +30,13 @@
 }
 
 /* Personalização */
+.titulo-exo {
+  font-family: "Exo", sans-serif;
+  font-size: calc(1.325rem + 0.9vw) !important;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 20px;
+}
 
 .date {
   font-weight: 500;
@@ -41,6 +48,12 @@
   font-weight: 500;
   font-size: 1.2rem !important;
   color: #585958;
+}
+
+@media (max-width: 767px) {
+  .carImg {
+    width: 80%;
+  }
 }
 
 @media (min-width: 768px) {

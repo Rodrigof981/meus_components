@@ -19,6 +19,7 @@
 
 /* Seu código vem aqui */
 body {
+  min-width: 320px;
   font-family: "Exo", sans-serif !important;
   background-color: var(--white);
   color: var(--black);
@@ -29,6 +30,7 @@ body {
 @media (max-width: 767px) {
   #inputFileContainer {
     width: fit-content;
+    justify-content: center;
     padding: 0.5rem;
   }
 
@@ -37,12 +39,23 @@ body {
     margin-right: 2rem;
     margin-bottom: 2rem;
   }
+
+#inputFileLabelRg,
+#inputFileLabelCpf,
+#inputFileLabelCnh,
+#inputFileLabelCr,
+#inputFileLabelCa {
+  background-color: #313131;
+  max-width: 30vw;
+  min-width: 20vw;
+}
 }
 
 @media (min-width: 768px) {
   #documentsContainer {
     padding-left: 15vw;
     padding-right: 15vw;
+    justify-content: start;
   }
   #inputFileContainer {
     width: 100%;

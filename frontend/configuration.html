@@ -10,6 +10,10 @@
       integrity="sha384-DQvkBjpPgn7RC31MCQoOeC9TI2kdqa4+BSgNMNj8v77fdC77Kj5zpWFTJaaAoMbC"
       crossorigin="anonymous"
     />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
     <link rel="stylesheet" href="css/style-config.css" />
     <link rel="stylesheet" href="css/global.css" />
   </head>
@@ -128,6 +132,40 @@
     </nav>
 
     <!-- Seu código vem aqui -->
+    <div class="container-config my-4">
+    <div class="titulo-exo">Configurações</div>
+    <div class="tabs">
+      <button class="tab active" onclick="showTab('sistema')">Sistema</button>
+      <button class="tab" onclick="showTab('perfil')">Perfil</button>
+    </div>
+
+    <div id="sistema" class="content-box descricao-texto">
+      <p><strong>Efeitos sonoros:</strong> desligado</p>
+      <p><strong>Animações:</strong> ativado</p>
+      <p><strong>Contraste:</strong> padrão</p>
+      <p><strong>Fonte:</strong> padrão</p>
+      <p><strong>Tamanho da fonte:</strong> padrão</p>
+      <p><strong>Receber notificações:</strong> ativado</p>
+      <p><strong>Receber e-mails:</strong> ativado</p>
+      <p><strong>Receber sms:</strong> ativado</p>
+    </div>
+
+    <div id="perfil" class="content-box descricao-texto" style="display:none">
+      <img src="img/exemplo-perfil.png" alt="Foto de perfil" class="profile-pic">
+      <p><strong>Nome:</strong> Jane Doe</p>
+      <p><strong>Data de nascimento:</strong> 21/02/1999</p>
+      <p><strong>CPF:</strong> 344.254.875-42</p>
+      <p><strong>RG:</strong> 12.345.678-9</p>
+      <p><strong>Endereço:</strong> Sorocaba, São Paulo</p>
+      <p><strong>Veículo:</strong> Corolla Altis Premium</p>
+      <p><strong>Chassi:</strong> LVVDA1A75D029813</p>
+      <p><strong>Código da compra:</strong> ************</p>
+    </div>
+
+    <div class="d-flex justify-content-center mb-2 mt-4">
+          <button type="submit" class="btn fw-semibold">Enviar</button>
+        </div>
+  </div>
 
     <!-- Rodapé -->
     <footer class="d-flex flex-wrap bg-black mt-auto">
@@ -197,5 +235,7 @@
       integrity="sha384-YUe2LzesAfftltw+PEaao2tjU/QATaW/rOitAq67e0CT0Zi2VVRL0oC4+gAaeBKu"
       crossorigin="anonymous"
     ></script>
+    <script src="js/configuration.js">
+    </script>
   </body>
 </html>

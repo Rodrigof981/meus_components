@@ -17,39 +17,6 @@
     <link rel="stylesheet" href="css/style-payment.css" />
     <link rel="stylesheet" href="css/global.css" />
   </head>
-  <!-- MODAL DE PAGAMENTO -->
-  <div
-    class="modal fade"
-    id="modalPagamento"
-    tabindex="-1"
-    aria-labelledby="modalPagamentoLabel"
-    aria-hidden="true"
-  >
-    <div class="modal-dialog modal-dialog-centered">
-      <div class="modal-content">
-        <div class="modal-header">
-          <h5 class="modal-title" id="modalPagamentoLabel">
-            Escolha a forma de pagamento
-          </h5>
-          <button
-            type="button"
-            class="btn-close"
-            data-bs-dismiss="modal"
-            aria-label="Fechar"
-          ></button>
-        </div>
-
-        <div class="modal-body d-flex flex-column gap-3">
-          <button onclick="irParaPagamentoAvista()" class="btn btn-dark">
-            Pagamento à vista
-          </button>
-          <button onclick="irParaFinanciamento()" class="btn btn-dark">
-            Financiamento
-          </button>
-        </div>
-      </div>
-    </div>
-  </div>
 
   <body class="d-flex flex-column min-vh-100">
     <!-- Navbar -->
@@ -175,7 +142,7 @@
 
     <!-- Pagamento à vista -->
     <div class="container my-4">
-      <div class="text-center pt-4">
+      <div class="text-center">
         <p class="titulo-exo">Pagamento à vista</p>
       </div>
       <div class="row g-0 align-items-start">

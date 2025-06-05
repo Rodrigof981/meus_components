@@ -18,89 +18,102 @@
 }
 
 /* Seu código vem aqui */
- .container-config {
-      max-width: 800px;
-      margin: auto;
-      text-align: center;
-    }
+.container-config {
+  max-width: 800px;
+  margin: auto;
+  text-align: center;
+}
 
-    .titulo-exo {
-      font-family: "Exo", sans-serif;
-      font-size: calc(1.325rem + 0.9vw) !important;
-      font-weight: 700;
-      text-align: center;
-      margin-bottom: 20px;
-    }
+.titulo-exo {
+  font-family: "Exo", sans-serif;
+  font-size: calc(1.325rem + 0.9vw) !important;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 20px;
+}
 
-    .tabs {
-      display: flex;
-      justify-content: center;
-      margin-bottom: 20px;
-    }
+.tabs {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
 
-    .tab {
-      flex: 1;
-      padding: 10px 0;
-      background-color: #eaeaea;
-      border: none;
-      cursor: pointer;
-      color: #000;
-      font-size: 1.3rem;
-      border-radius: 5px;
-    }
+.tab {
+  flex: 1;
+  padding: 5px 0;
+  background-color: #eaeaea;
+  border: none;
+  cursor: pointer;
+  color: #000;
+  font-size: calc(1.1rem + 0.9vw) !important;
+  border-radius: 5px;
+}
 
-    .tab.active {
-      background-color: #2e2e2e;
-      color: #fff;
-    }
+.tab.active {
+  background-color: #2e2e2e;
+  color: #fff;
+}
 
-    .content-box {
-      background-color: #f4f4f4;
-      padding: 25px;
-      border-radius: 20px;
-      text-align: left;
-      margin-bottom: 20px;
-      width: 600px;
-      height: auto;
-    }
+.content-box {
+  background-color: #f4f4f4;
+  padding: 25px;
+  border-radius: 20px;
+  text-align: left;
+  margin-bottom: 20px;
+  width: 600px;
+  height: auto;
+}
 
-    @media (max-width: 767px) {
-      .content-box {
-        background-color: #f4f4f4;
-        padding: 25px;
-        border-radius: 20px;
-        text-align: left;
-        margin-bottom: 20px;
-        width: 100%;
-        height: auto;
-      }
-    }
+@media (max-width: 767px) {
+  .content-box {
+    background-color: #f4f4f4;
+    padding: 25px;
+    border-radius: 20px;
+    text-align: left;
+    margin-bottom: 20px;
+    width: 100%;
+    max-width: 320px;
+    height: auto;
+  }
+}
 
-    .descricao-texto {
-      font-family: "Exo", sans-serif;
-      font-size: 1.25rem;
-      font-weight: 400;
-      line-height: 1.2;
-      text-align: justify;
-      color: var(--black);
-    }
+@media (min-width: 768px) {
+  .tab {
+    flex: 1;
+    padding: 5px 0;
+    background-color: #eaeaea;
+    border: none;
+    cursor: pointer;
+    color: #000;
+    font-size: calc(0.5rem + 0.9vw) !important;
+    border-radius: 5px;
+  }
+}
 
-    .btn {
-      background-color: var(--red);
-      color: var(--white);
-      width: 12rem;
-    }
+.descricao-texto {
+  font-family: "Exo", sans-serif;
+  font-size: 1.25rem;
+  font-weight: 400;
+  line-height: 1.2;
+  color: var(--black);
+}
 
-    .btn:hover {
-      background-color: var(--red);
-      color: var(--white) !important;
-    }
+.btn {
+  background-color: var(--red);
+  color: var(--white);
+  width: 12rem;
+}
 
-    .profile-pic {
-      display: block;
-      margin: 0 auto 20px;
-      width: 80px;
-      height: 80px;
-      object-fit: cover;
-      border-radius: 50%;
-    }
+.btn:hover {
+  background-color: var(--red);
+  color: var(--white) !important;
+}
+
+.profile-pic {
+  display: block;
+  margin: 0 auto 20px;
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 50%;
+}

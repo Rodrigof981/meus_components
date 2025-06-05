@@ -10,11 +10,22 @@ function renderInputs() {
   const inputFileContainer = document.getElementById("inputFileContainer");
   inputFiles.forEach((file) => {
     const row = document.createElement("div");
-    row.className = "justify-content-start row ";
+    row.className = "justify-content-start row";
     row.id = `inputFileRow${file.id}`;
 
-    const header = document.createElement("h4");
-    header.innerHTML = `<img class="icon me-1" src="img/icon-file-lines.png" id="icon" /> ${file.label}`;
+    const header = document.createElement("div");
+    header.className = "d-flex flex-nowrap mb-2 mx-0"
+
+    const icon = document.createElement("img");
+    icon.className = "icon me-1";
+    icon.id = "icon";
+    icon.src = "img/icon-file-lines.png";
+    header.appendChild(icon);
+
+    const title = document.createElement("h4");
+    title.innerHTML = `${file.label}`;
+
+    header.appendChild(title);
     row.appendChild(header);
 
     const inputGroup = document.createElement("div");
@@ -35,7 +46,7 @@ function renderInputs() {
 
     const span = document.createElement("span");
     span.id = `verifyInputFile${file.id}`;
-    span.className = "form-control border-0 border-start-0 d-md-block";
+    span.className = "form-control border-0 border-start-0";
     span.textContent = "Nenhum arquivo escolhido";
 
     row.appendChild(inputGroup);
@@ -66,14 +77,13 @@ function setupFileInput(inputId, labelId, verifyId) {
   if (fileInput && fileLabel && verifySpan) {
     fileInput.addEventListener("change", function () {
       let fileName = this.files[0]
-        ? this.files[0].name
-        : "Nenhum arquivo escolhido";
+        ? this.files[0].name : "Nenhum arquivo escolhido";
       fileLabel.textContent = fileName;
       if (fileName !== "Nenhum arquivo escolhido") {
         verifySpan.classList.add("d-none");
       } else {
-        verifySpan.classList.remove("d-none");
         verifySpan.textContent = "Nenhum arquivo escolhido";
+        verifySpan.classList.remove("d-none");
       }
     });
   } else {

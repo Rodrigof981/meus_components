@@ -14,6 +14,14 @@
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
     />
+    <link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css"
+/>
+<link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css"
+/>
     <link rel="stylesheet" href="css/teste.css" />
     <link rel="stylesheet" href="css/global.css" />
   </head>
@@ -140,221 +148,47 @@
       </div>
     </nav>
 
-    <!-- Homepage -->
-    <div class="container my-4">
-      <div class="text-center">
-        <p class="titulo-exo">Corolla Altis Premium</p>
-      </div>
-      <div class="row g-0 align-items-start">
-        <!-- Coluna da Imagem -->
-        <div class="col-md-6 text-center p-3 mx-auto mt-0 mt-md-4">
-          <img src="img/carro-linha.png" class="img-fluid" alt="Carro preto" />
-        </div>
-
-        <!-- Coluna de Texto -->
-        <div class="col-md-3 p-4 mt-0 mx-auto">
-          <h5 class="subtitulo-exo">Pontos fortes:</h5>
-          <div class="descricao-texto">
-            <p>
-              <img
-                src="img/icon-seguranca.png"
-                alt="Segurança"
-                class="img-icon-text"
-              />
-              Segurança
-            </p>
-            <p>
-              <img
-                src="img/icon-perfomance.png"
-                alt="Performance"
-                class="img-icon-text"
-              />
-              Performance
-            </p>
-            <p>
-              <img
-                src="img/icon-conectividade.png"
-                alt="Conectividade"
-                class="img-icon-text"
-              />
-              Conectividade
-            </p>
-          </div>
-        </div>
-
-        <!-- Coluna de Texto -->
-        <div class="col-md-3 p-4 mt-0 mx-auto">
-          <h5 class="subtitulo-exo">Avaliação:</h5>
-          <div class="descricao-texto">
-            <p>⭐⭐⭐⭐⭐</p>
-          </div>
-          <h5 class="subtitulo-exo">Ficha técnica</h5>
-          <div class="descricao-texto">
-            <p>
-              <a href="technical-file.html">Acessar &gt;</a>
-            </p>
-          </div>
-        </div>
-
-        <div class="d-flex justify-content-center mb-5 mt-4">
-          <button type="submit" class="btn fw-semibold">
-            Acompanhar meu carro
-          </button>
-        </div>
-      </div>
-    </div>
-
-    <div class="container my-4">
-      <div class="text-center">
+    <section class="carrossel-concessionaria">
         <p class="titulo-exo">
           Concessionárias favoritas<img
             src="img/icon-coracao.png"
             alt="Coração"
-            class="img-icon-title"
+            class="icone"
           />
         </p>
-      </div>
 
-      <div class="row g-0 align-items-start">
-        <!-- Carrossel -->
-        <div class="wrapper">
-          <div class="carousel">
-            <!-- Primeira imagem -->
-            <div class="img-container col-xxl-3 text-center p-2">
-              <div class="img-wrapper">
-                <img src="img/Ramires Motors2.png" alt="Ramires Motors" />
-                <div class="img-footer">Ramires Motors</div>
-              </div>
-            </div>
-            <!-- Segunda imagem -->
-            <div class="img-container col-xxl-3 text-center p-2">
-              <div class="img-wrapper">
-                <img src="img/T-Drive2.jpg" alt="T-Drive" />
-                <div class="img-footer">T-Drive</div>
-              </div>
-            </div>
-            <div class="img-container">
-              <button
-                class="button-more"
-                data-bs-toggle="modal"
-                data-bs-target="#meuPopUp"
-              >
-                <img src="img/icon-more.png" alt="Mais" class="img-mais" />
-              </button>
-            </div>
+      <div class="owl-carousel custom-carousel owl-theme">
+        <div class="item active" style="background-image: url(img/Ramires\ Motors.jpg);">
+          <div class="item-desc">
+            <h3>Dota 2</h3>
+            <p>Dota 2 is a multiplayer online battle arena by Valve. The game is a sequel to Defense of the
+              Ancients, which was a community-created mod for Blizzard Entertainment's Warcraft III.</p>
+          </div>
+        </div>
+        <div class="item" style="background-image: url(https://www.yudiz.com/codepen/expandable-animated-card-slider/winter-3.jpg);">
+          <div class="item-desc">
+            <h3>The Witcher 3</h3>
+            <p>The Witcher 3 is a multiplayer online battle arena by Valve. The game is a sequel to Defense
+              of the Ancients, which was a community-created mod for Blizzard Entertainment's Warcraft III.</p>
+          </div>
+        </div>
+        <div class="item" style="background-image: url(https://www.yudiz.com/codepen/expandable-animated-card-slider/rdr-2.jpg);">
+          <div class="item-desc">
+            <h3>RDR 2</h3>
+            <p>RDR 2 is a multiplayer online battle arena by Valve. The game is a sequel to Defense of the
+              Ancients, which was a community-created mod for Blizzard Entertainment's Warcraft III.</p>
+          </div>
+        </div>
+        <div class="item" style="background-image: url(https://www.yudiz.com/codepen/expandable-animated-card-slider/pubg.jpg);">
+          <div class="item-desc">
+            <h3>PUBG Mobile</h3>
+            <p>PUBG 2 is a multiplayer online battle arena by Valve. The game is a sequel to Defense of the
+              Ancients, which was a community-created mod for Blizzard Entertainment's Warcraft III.</p>
           </div>
         </div>
       </div>
-    </div>
-
-    <!-- Manuais e Dicas -->
-    <div class="container my-4">
-      <div class="text-center">
-        <p class="titulo-exo">
-          Manuais e dicas<img
-            src="img/icon-doc2.png"
-            alt="documento"
-            class="img-icon-title"
-          />
-        </p>
       </div>
-
-      <div class="row g-0 align-items-start">
-        <!-- Select -->
-        <select id="categoria" class="form-select select-custom">
-          <option selected disabled>Selecione a categoria</option>
-          <option value="corolla">Corolla</option>
-          <option value="yaris">Yaris</option>
-          <option value="sedã">Sedã</option>
-          <option value="hilux">Hilux</option>
-        </select>
-      </div>
-    </div>
-
-    <!-- Estrutura do Pop-up -->
-    <div
-      class="modal fade"
-      id="meuPopUp"
-      tabindex="-1"
-      aria-labelledby="tituloPopUp"
-      aria-hidden="true"
-    >
-      <div class="modal-dialog modal-lg">
-        <div class="modal-content">
-          <!-- Cabeçalho do pop-up -->
-          <div class="modal-header">
-            <h3 class="modal-title" id="tituloPopUp">
-              Escolher concessionária favorita
-            </h3>
-            <button
-              type="button"
-              class="btn-close"
-              data-bs-dismiss="modal"
-              aria-label="Fechar"
-            ></button>
-          </div>
-
-          <!-- Corpo do pop-up -->
-          <div class="modal-body">
-            <form>
-              <div class="mb-3 select-custom-propup">
-                <label for="estado" class="form-label">Estado</label>
-                <select id="estado" class="form-select">
-                  <option selected disabled>Selecione o estado</option>
-                  <option value="SP">São Paulo</option>
-                  <option value="RJ">Rio de Janeiro</option>
-                  <option value="MG">Minas Gerais</option>
-                  <option value="RS">Rio Grande do Sul</option>
-                </select>
-              </div>
-
-              <div class="mb-3 select-custom-propup">
-                <label for="cidade" class="form-label">Cidade</label>
-                <select id="cidade" class="form-select">
-                  <option selected disabled>Selecione a cidade</option>
-                  <option value="sorocaba">Sorocaba</option>
-                  <option value="campinas">Campinas</option>
-                  <option value="santos">Santos</option>
-                </select>
-              </div>
-
-              <div class="mb-3 select-custom-propup">
-                <label for="concessionarias" class="form-label"
-                  >Concessionárias</label
-                >
-                <select id="concessionarias" class="form-select">
-                  <option selected disabled>Selecione a concessionária</option>
-                  <option value="ramires">Ramires Motors</option>
-                  <option value="tdrive">T-Drive</option>
-                  <option value="toyocar">Toyocar</option>
-                </select>
-              </div>
-
-              <div class="mb-3 text-center">
-                <img
-                  src="img/Ramires.jpg"
-                  alt="Loja"
-                  class="img-fluid"
-                  style="max-width: 100%; height: auto"
-                />
-              </div>
-
-              <p>
-                <strong>Endereço:</strong> Avenida Darcí Carvalho Dafferner, 301
-                - Alto da Boa Vista - Sorocaba-SP
-              </p>
-            </form>
-          </div>
-
-          <!-- Rodapé do pop-up -->
-          <div class="modal-footer d-flex justify-content-center">
-            <button class="btn btn-danger btn-lg-custom">
-              <strong>Favoritar</strong>
-            </button>
-          </div>
-        </div>
-      </div>
-    </div>
+    </section>
 
     <!-- Rodapé -->
     <footer class="d-flex flex-wrap bg-black mt-auto">
@@ -424,6 +258,12 @@
       integrity="sha384-YUe2LzesAfftltw+PEaao2tjU/QATaW/rOitAq67e0CT0Zi2VVRL0oC4+gAaeBKu"
       crossorigin="anonymous"
     ></script>
+    
+    <!-- jQuery (necessário para Owl Carousel) -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+    <!-- Owl Carousel JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
     <script src="js/homepage.js"></script>
   </body>
 </html>

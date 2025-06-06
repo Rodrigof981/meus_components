@@ -15,13 +15,13 @@
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
     />
     <link
-  rel="stylesheet"
-  href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css"
-/>
-<link
-  rel="stylesheet"
-  href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css"
-/>
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css"
+    />
     <link rel="stylesheet" href="css/teste.css" />
     <link rel="stylesheet" href="css/global.css" />
   </head>
@@ -148,47 +148,272 @@
       </div>
     </nav>
 
-    <section class="carrossel-concessionaria">
-        <p class="titulo-exo">
-          Concessionárias favoritas<img
-            src="img/icon-coracao.png"
-            alt="Coração"
-            class="icone"
-          />
-        </p>
+    <p class="titulo-exo pt-4 text-center">Corolla Altis Premium</p>
 
-      <div class="owl-carousel custom-carousel owl-theme">
-        <div class="item active" style="background-image: url(img/Ramires\ Motors.jpg);">
-          <div class="item-desc">
-            <h3>Dota 2</h3>
-            <p>Dota 2 is a multiplayer online battle arena by Valve. The game is a sequel to Defense of the
-              Ancients, which was a community-created mod for Blizzard Entertainment's Warcraft III.</p>
+    <div class="container">
+      <div class="row align-items-center d-none d-md-flex">
+        <div class="col-md-6">
+          <div class="d-flex justify-content-center align-items-center">
+            <img
+              src="img/carro-linha.png"
+              alt="Seu carro Toyota"
+              class="img-fluid mx-auto carImg"
+              aria-hidden="true"
+            />
           </div>
         </div>
-        <div class="item" style="background-image: url(https://www.yudiz.com/codepen/expandable-animated-card-slider/winter-3.jpg);">
-          <div class="item-desc">
-            <h3>The Witcher 3</h3>
-            <p>The Witcher 3 is a multiplayer online battle arena by Valve. The game is a sequel to Defense
-              of the Ancients, which was a community-created mod for Blizzard Entertainment's Warcraft III.</p>
+
+        <div class="col-md-6">
+          <div class="row">
+            <div class="col-6">
+              <h3 class="subtitulo-exo">Pontos fortes:</h3>
+              <p class="descricao-texto d-flex align-items-center gap-3">
+                <img
+                  src="img/icon-seguranca.png"
+                  alt="Segurança"
+                  class="img-icon-text"
+                />
+                Segurança
+              </p>
+              <p class="descricao-texto d-flex align-items-center gap-3">
+                <img
+                  src="img/icon-performance.png"
+                  alt="Performance"
+                  class="img-icon-text"
+                />
+                Performance
+              </p>
+              <p class="descricao-texto d-flex align-items-center gap-3">
+                <img
+                  src="img/icon-conectividade.png"
+                  alt="Conectividade"
+                  class="img-icon-text"
+                />
+                Conectividade
+              </p>
+            </div>
+
+            <div class="col-6">
+              <h3 class="subtitulo-exo ps-3">Avaliação</h3>
+              <fieldset class="rating">
+                <input
+                  type="radio"
+                  id="star5"
+                  name="rating"
+                  value="5"
+                  checked
+                /><label
+                  class="full"
+                  for="star5"
+                  title="Awesome - 5 stars"
+                ></label>
+                <input
+                  type="radio"
+                  id="star4half"
+                  name="rating"
+                  value="4 and a half"
+                /><label
+                  class="half"
+                  for="star4half"
+                  title="Pretty good - 4.5 stars"
+                ></label>
+                <input type="radio" id="star4" name="rating" value="4" /><label
+                  class="full"
+                  for="star4"
+                  title="Pretty good - 4 stars"
+                ></label>
+                <input
+                  type="radio"
+                  id="star3half"
+                  name="rating"
+                  value="3 and a half"
+                /><label
+                  class="half"
+                  for="star3half"
+                  title="Meh - 3.5 stars"
+                ></label>
+                <input type="radio" id="star3" name="rating" value="3" /><label
+                  class="full"
+                  for="star3"
+                  title="Meh - 3 stars"
+                ></label>
+                <input
+                  type="radio"
+                  id="star2half"
+                  name="rating"
+                  value="2 and a half"
+                /><label
+                  class="half"
+                  for="star2half"
+                  title="Kinda bad - 2.5 stars"
+                ></label>
+                <input type="radio" id="star2" name="rating" value="2" /><label
+                  class="full"
+                  for="star2"
+                  title="Kinda bad - 2 stars"
+                ></label>
+                <input
+                  type="radio"
+                  id="star1half"
+                  name="rating"
+                  value="1 and a half"
+                /><label
+                  class="half"
+                  for="star1half"
+                  title="Meh - 1.5 stars"
+                ></label>
+                <input type="radio" id="star1" name="rating" value="1" /><label
+                  class="full"
+                  for="star1"
+                  title="Sucks big time - 1 star"
+                ></label>
+                <input
+                  type="radio"
+                  id="starhalf"
+                  name="rating"
+                  value="half"
+                /><label
+                  class="half"
+                  for="starhalf"
+                  title="Sucks big time - 0.5 stars"
+                ></label>
+              </fieldset>
+
+              <h3 class="subtitulo-exo ps-3">Ficha técnica</h3>
+            </div>
+
+            <div class="col-12">
+              <div class="d-flex justify-content-center mb-5 mt-4">
+                <button type="submit" class="btn fw-semibold">
+                  Acompanhar meu carro
+                </button>
+              </div>
+            </div>
           </div>
         </div>
-        <div class="item" style="background-image: url(https://www.yudiz.com/codepen/expandable-animated-card-slider/rdr-2.jpg);">
-          <div class="item-desc">
-            <h3>RDR 2</h3>
-            <p>RDR 2 is a multiplayer online battle arena by Valve. The game is a sequel to Defense of the
-              Ancients, which was a community-created mod for Blizzard Entertainment's Warcraft III.</p>
-          </div>
-        </div>
-        <div class="item" style="background-image: url(https://www.yudiz.com/codepen/expandable-animated-card-slider/pubg.jpg);">
-          <div class="item-desc">
-            <h3>PUBG Mobile</h3>
-            <p>PUBG 2 is a multiplayer online battle arena by Valve. The game is a sequel to Defense of the
-              Ancients, which was a community-created mod for Blizzard Entertainment's Warcraft III.</p>
-          </div>
+
+        <div class="col-12">
+          <p class="subtitulo-exo pt-4 text-center">
+            Concessionárias favoritas<img
+              src="img/icon-coracao.png"
+              alt="Coração"
+              class="icone"
+            />
+          </p>
+
+          <!-- Carrossel -->
+          <section class="carrossel-concessionaria">
+            <div class="owl-carousel custom-carousel owl-theme">
+              <div
+                class="item active"
+                style="background-image: url(img/ramires.png)"
+              >
+                <div class="item-desc">
+                  <h3>Ramires Motors</h3>
+                  <p>
+                    Avenida Darcí Carvalho Dafferner, 301 - Alto da Boa Vista,
+                    Sorocaba - SP, CEP 18085-850
+                  </p>
+                </div>
+              </div>
+              <div class="item" style="background-image: url(img/t-drive.png)">
+                <div class="item-desc">
+                  <h3>T-Drive Alphaville</h3>
+                  <p>
+                    Alameda Tocantins, 955 - Alphaville, Barueri - SP, CEP
+                    06455-020
+                  </p>
+                </div>
+              </div>
+              <div class="botao">
+                <div
+                  class="add"
+                  data-bs-toggle="modal"
+                  data-bs-target="#addImageModal"
+                >
+                  <img src="img/mais.png" alt="ícone de adição" />
+                </div>
+              </div>
+            </div>
+          </section>
         </div>
       </div>
+    </div>
+
+    <!-- Pop-up -->
+    <div
+      class="modal fade"
+      id="addImageModal"
+      tabindex="-1"
+      aria-labelledby="addImageModalLabel"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <form id="imageForm">
+            <div class="modal-header">
+              <h5 class="modal-title" id="addImageModalLabel">
+                Adicionar Concessionária
+              </h5>
+              <button
+                type="button"
+                class="btn-close"
+                data-bs-dismiss="modal"
+                aria-label="Fechar"
+              ></button>
+            </div>
+            <div class="modal-body">
+              <div class="mb-3">
+                <label for="imageInput" class="form-label"
+                  >Selecionar imagem</label
+                >
+                <input
+                  type="file"
+                  class="form-control"
+                  id="imageInput"
+                  accept="image/*"
+                  required
+                />
+              </div>
+              <div class="mb-3">
+                <label for="titleInput" class="form-label"
+                  >Nome da concessionária</label
+                >
+                <input
+                  type="text"
+                  class="form-control"
+                  id="titleInput"
+                  placeholder="Ex: Ramires Motors"
+                  required
+                />
+              </div>
+              <div class="mb-3">
+                <label for="descriptionInput" class="form-label"
+                  >Descrição</label
+                >
+                <textarea
+                  class="form-control"
+                  id="descriptionInput"
+                  rows="3"
+                  placeholder="Digite a descrição"
+                  required
+                ></textarea>
+              </div>
+            </div>
+            <div class="modal-footer">
+              <button type="submit" class="btn btn-success">Salvar</button>
+              <button
+                type="button"
+                class="btn btn-secondary"
+                data-bs-dismiss="modal"
+              >
+                Cancelar
+              </button>
+            </div>
+          </form>
+        </div>
       </div>
-    </section>
+    </div>
 
     <!-- Rodapé -->
     <footer class="d-flex flex-wrap bg-black mt-auto">
@@ -258,7 +483,7 @@
       integrity="sha384-YUe2LzesAfftltw+PEaao2tjU/QATaW/rOitAq67e0CT0Zi2VVRL0oC4+gAaeBKu"
       crossorigin="anonymous"
     ></script>
-    
+
     <!-- jQuery (necessário para Owl Carousel) -->
     <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
 

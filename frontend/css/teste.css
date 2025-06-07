@@ -138,7 +138,9 @@ label {
 
 .rating {
   border: none;
-  float: left;
+  display: flex;
+  justify-content: flex-start;
+  position: relative;
 }
 
 .rating > input {

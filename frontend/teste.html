@@ -145,7 +145,7 @@
     <p class="titulo-exo pt-4 text-center">Corolla Altis Premium</p>
 
     <div class="container">
-      <div class="row align-items-center d-none d-md-flex">
+      <div class="row align-items-center d-flex">
         <div class="col-md-6">
           <div class="d-flex justify-content-center align-items-center">
             <img
@@ -157,11 +157,11 @@
           </div>
         </div>
 
-        <div class="col-md-6">
+        <div class="col-md-6 pt-4 pt-md-0 col-12 d-flex flex-column align-items-center text-center text-md-start">
           <div class="row">
-            <div class="col-6">
+            <div class="col-md-6 col-12 text-center text-md-start">
               <h3 class="subtitulo-exo">Pontos fortes:</h3>
-              <p class="descricao-texto d-flex align-items-center gap-3">
+              <p class="descricao-texto d-flex align-items-center justify-content-md-start justify-content-center gap-3">
                 <img
                   src="img/icon-seguranca.png"
                   alt="Segurança"
@@ -169,7 +169,7 @@
                 />
                 Segurança
               </p>
-              <p class="descricao-texto d-flex align-items-center gap-3">
+              <p class="descricao-texto d-flex align-items-center justify-content-md-start justify-content-center gap-3">
                 <img
                   src="img/icon-performance.png"
                   alt="Performance"
@@ -177,7 +177,7 @@
                 />
                 Performance
               </p>
-              <p class="descricao-texto d-flex align-items-center gap-3">
+              <p class="descricao-texto d-flex align-items-center justify-content-md-start justify-content-center gap-3">
                 <img
                   src="img/icon-conectividade.png"
                   alt="Conectividade"
@@ -187,100 +187,37 @@
               </p>
             </div>
 
-            <div class="col-6">
-              <h3 class="subtitulo-exo ps-3">Avaliação</h3>
-              <fieldset class="rating">
-                <input
-                  type="radio"
-                  id="star5"
-                  name="rating"
-                  value="5"
-                  checked
-                /><label
-                  class="full"
-                  for="star5"
-                  title="Awesome - 5 stars"
-                ></label>
-                <input
-                  type="radio"
-                  id="star4half"
-                  name="rating"
-                  value="4 and a half"
-                /><label
-                  class="half"
-                  for="star4half"
-                  title="Pretty good - 4.5 stars"
-                ></label>
-                <input type="radio" id="star4" name="rating" value="4" /><label
-                  class="full"
-                  for="star4"
-                  title="Pretty good - 4 stars"
-                ></label>
-                <input
-                  type="radio"
-                  id="star3half"
-                  name="rating"
-                  value="3 and a half"
-                /><label
-                  class="half"
-                  for="star3half"
-                  title="Meh - 3.5 stars"
-                ></label>
-                <input type="radio" id="star3" name="rating" value="3" /><label
-                  class="full"
-                  for="star3"
-                  title="Meh - 3 stars"
-                ></label>
-                <input
-                  type="radio"
-                  id="star2half"
-                  name="rating"
-                  value="2 and a half"
-                /><label
-                  class="half"
-                  for="star2half"
-                  title="Kinda bad - 2.5 stars"
-                ></label>
-                <input type="radio" id="star2" name="rating" value="2" /><label
-                  class="full"
-                  for="star2"
-                  title="Kinda bad - 2 stars"
-                ></label>
-                <input
-                  type="radio"
-                  id="star1half"
-                  name="rating"
-                  value="1 and a half"
-                /><label
-                  class="half"
-                  for="star1half"
-                  title="Meh - 1.5 stars"
-                ></label>
-                <input type="radio" id="star1" name="rating" value="1" /><label
-                  class="full"
-                  for="star1"
-                  title="Sucks big time - 1 star"
-                ></label>
-                <input
-                  type="radio"
-                  id="starhalf"
-                  name="rating"
-                  value="half"
-                /><label
-                  class="half"
-                  for="starhalf"
-                  title="Sucks big time - 0.5 stars"
-                ></label>
-              </fieldset>
+            <div class="col-md-6 col-12 text-center text-md-start pt-3 pt-md-0">
+              <h3 class="subtitulo-exo">Avaliação</h3>
+              <div class='rating-stars d-flex justify-content-md-start justify-content-center'>
+                <ul id='stars'>
+                  <li class='star' data-value='1'>
+                    <i class='fa fa-star fa-fw'></i>
+                  </li>
+                  <li class='star' data-value='2'>
+                    <i class='fa fa-star fa-fw'></i>
+                  </li>
+                  <li class='star' data-value='3'>
+                    <i class='fa fa-star fa-fw'></i>
+                  </li>
+                  <li class='star' data-value='4'>
+                    <i class='fa fa-star fa-fw'></i>
+                  </li>
+                  <li class='star' data-value='5'>
+                    <i class='fa fa-star fa-fw'></i>
+                  </li>
+                </ul>
+              </div>
               
-              <h3 class="subtitulo-exo ps-3">Ficha técnica</h3>
+              <h3 class="subtitulo-exo pt-3 pt-md-1">Ficha técnica</h3>
+              <a href="technical-file.html"><p class="descricao-texto acessar text-center text-md-start">Acessar &gt;</p></a>
             </div>
 
             <div class="col-12">
-              <div class="d-flex justify-content-center mb-5 mt-4">
-                <button type="submit" class="btn fw-semibold">
+              <div class="d-flex justify-content-center mb-md-5 mb-3 mt-md-4 mt-2">
+                <a href="order-status.html"><button type="button" class="btn fw-semibold">
                   Acompanhar meu carro
-                </button>
+                </button></a>
               </div>
             </div>
           </div>
@@ -330,6 +267,42 @@
               </div>
             </div>
           </section>
+        </div>
+
+        <div class="col-12">
+          <p class="subtitulo-exo text-center">
+            Manuais e dicas<img
+              src="img/icon-manuais.png"
+              alt="Documentação"
+              class="icone2"
+            />
+          </p>
+          <div class="row">
+            <div class="col-md-3 col-6 d-flex flex-column align-items-center text-center mb-3">
+              <a href="https://media.toyota.com.br/80cc0f18-d480-4aad-9233-ae5ef11d890d.pdf" target="_blank">
+                <img src="img/icon-proprietario.png" alt="manual do proprietario" />
+                <p class="descricao-texto fw-semibold">Manual do proprietário</p>
+              </a>
+            </div>
+            <div class="col-md-3 col-6 d-flex flex-column align-items-center text-center">
+              <a href="https://media.toyota.com.br/784cd621-2b55-4c86-af83-d69b69657874.pdf" target="_blank">
+                <img src="img/icon-multimidia.png" alt="manual do multimídia" />
+                <p class="descricao-texto fw-semibold">Manual do multimídia</p>
+              </a>
+            </div>
+            <div class="col-md-3 col-6 d-flex flex-column align-items-center text-center">
+              <a href="https://media.toyota.com.br/cea8db84-0e77-4e48-9ab7-d018f1917047.pdf" target="_blank">
+                <img src="img/icon-bombeiro.png" alt="manual do bombeiro" />
+                <p class="descricao-texto fw-semibold">Manual do bombeiro</p>
+              </a>
+            </div>
+            <div class="col-md-3 col-6 d-flex flex-column align-items-center text-center">
+              <a href="https://media.toyota.com.br/b287c8f7-1740-44bc-b4b7-14efd31e1da6.pdf" target="_blank">
+                <img src="img/icon-segurancam.png" alt="manual de segurança no trânsito" />
+                <p class="descricao-texto fw-semibold">Manual de Segurança</p>
+              </a>
+            </div>
+          </div>
         </div>
       </div>
     </div>
@@ -484,5 +457,6 @@
     <!-- Owl Carousel JS -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
     <script src="js/homepage.js"></script>
+    <script src="js/estrelas.js"></script>
   </body>
 </html>

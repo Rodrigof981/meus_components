@@ -96,14 +96,33 @@ button {
   color: var(--black);
 }
 
+.acessar {
+  margin-top: -0.5rem;
+  padding-top: 0rem;
+}
+
 .icone {
   width: 25px;
   margin-left: 1rem;
 }
 
+.icone2 {
+  width: 30px;
+  margin-left: 1rem;
+}
+
+.img-icon-text {
+  width: 30px;
+  height: auto;
+}
+
 @media (max-width: 767px) {
   .carImg {
     width: 80%;
+  }
+  .img-icon-text {
+    width: 20px;
+    height: auto;
   }
 }
 
@@ -124,57 +143,50 @@ button {
   color: var(--white) !important;
 }
 
-.img-icon-text {
-  width: 30px;
-  height: auto;
+.manual {
+  font-size: 1rem;
+  padding: 12px 12px;
+  border-radius: 4px;
+  border-color: #cfcfcf;
+  background-color: #f2f2f2;
 }
 
 /* configuração avaliação */
-fieldset,
-label {
-  margin: 0;
+.rating-stars ul {
+  list-style-type: none;
   padding: 0;
+  width: 80%;
 }
 
-.rating {
-  border: none;
-  display: flex;
-  justify-content: flex-start;
-  position: relative;
-}
-
-.rating > input {
-  display: none;
-}
-.rating > label:before {
-  margin: 0 5px;
-  font-size: 1.25em;
-  font-family: FontAwesome;
+.rating-stars ul > li.star {
   display: inline-block;
-  content: "\f005";
 }
 
-.rating > .half:before {
-  content: "\f089";
-  position: absolute;
+.rating-stars ul > li.star > i.fa {
+  font-size: 1.5em;
+  color: var(--gray);
 }
 
-.rating > label {
-  color: #ddd;
-  float: right;
+.rating-stars ul > li.star.hover > i.fa {
+  color: #fed457;
 }
 
-.rating > input:checked ~ label,
-.rating:not(:checked) > label:hover,
-.rating:not(:checked) > label:hover ~ label {
-  color: #ffd700;
+.rating-stars ul > li.star.selected > i.fa {
+  color: #ffcc36;
 }
 
-.rating > input:checked + label:hover,
-.rating > input:checked ~ label:hover,
-.rating > label:hover ~ input:checked ~ label,
-.rating > input:checked ~ label:hover ~ label {
-  color: #ffed85;
+@media (max-width: 767px) {
+  .rating-stars ul > li.star > i.fa {
+    font-size: 1.3em;
+    color: var(--gray);
+  }
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+  .rating-stars ul > li.star > i.fa {
+    font-size: 1em;
+    color: var(--gray);
+  }
 }
 
 /* configuração do carrossel */

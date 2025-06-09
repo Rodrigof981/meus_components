@@ -278,28 +278,28 @@
             />
           </p>
           <div class="row">
-            <div class="col-md-3 col-6 d-flex flex-column align-items-center text-center mb-3">
+            <div class="col-md-3 col-6 d-flex flex-column align-items-center text-center mb-md-5 mb-1 mt-md-4">
               <a href="https://media.toyota.com.br/80cc0f18-d480-4aad-9233-ae5ef11d890d.pdf" target="_blank">
-                <img src="img/icon-proprietario.png" alt="manual do proprietario" />
-                <p class="descricao-texto fw-semibold">Manual do proprietário</p>
+                <img src="img/icon-proprietario.png" alt="manual do proprietario" class="icones-manual"/>
+                <p class="descricao-texto-manual fw-semibold">Manual do proprietário</p>
               </a>
             </div>
-            <div class="col-md-3 col-6 d-flex flex-column align-items-center text-center">
+            <div class="col-md-3 col-6 d-flex flex-column align-items-center text-center mb-md-5 mt-md-4">
               <a href="https://media.toyota.com.br/784cd621-2b55-4c86-af83-d69b69657874.pdf" target="_blank">
-                <img src="img/icon-multimidia.png" alt="manual do multimídia" />
-                <p class="descricao-texto fw-semibold">Manual do multimídia</p>
+                <img src="img/icon-multimidia.png" alt="manual do multimídia" class="icones-manual"/>
+                <p class="descricao-texto-manual fw-semibold">Manual do multimídia</p>
               </a>
             </div>
-            <div class="col-md-3 col-6 d-flex flex-column align-items-center text-center">
+            <div class="col-md-3 col-6 d-flex flex-column align-items-center text-center mb-md-5 mb-3 mt-md-4">
               <a href="https://media.toyota.com.br/cea8db84-0e77-4e48-9ab7-d018f1917047.pdf" target="_blank">
-                <img src="img/icon-bombeiro.png" alt="manual do bombeiro" />
-                <p class="descricao-texto fw-semibold">Manual do bombeiro</p>
+                <img src="img/icon-bombeiro.png" alt="manual do bombeiro" class="icones-manual"/>
+                <p class="descricao-texto-manual fw-semibold">Manual do bombeiro</p>
               </a>
             </div>
-            <div class="col-md-3 col-6 d-flex flex-column align-items-center text-center">
+            <div class="col-md-3 col-6 d-flex flex-column align-items-center text-center mb-md-5 mb-3 mt-md-4">
               <a href="https://media.toyota.com.br/b287c8f7-1740-44bc-b4b7-14efd31e1da6.pdf" target="_blank">
-                <img src="img/icon-segurancam.png" alt="manual de segurança no trânsito" />
-                <p class="descricao-texto fw-semibold">Manual de Segurança</p>
+                <img src="img/icon-segurancam.png" alt="manual de segurança no trânsito" class="icones-manual"/>
+                <p class="descricao-texto-manual fw-semibold">Manual de Segurança</p>
               </a>
             </div>
           </div>
@@ -309,7 +309,7 @@
 
     <!-- Pop-up -->
     <div
-      class="modal fade"
+      class="modal modal-lg fade"
       id="addImageModal"
       tabindex="-1"
       aria-labelledby="addImageModalLabel"
@@ -319,8 +319,8 @@
         <div class="modal-content">
           <form id="imageForm">
             <div class="modal-header">
-              <h5 class="modal-title" id="addImageModalLabel">
-                Adicionar Concessionária
+              <h5 class="titulo-modal" id="addImageModalLabel">
+                Escolher concessionária favorita
               </h5>
               <button
                 type="button"
@@ -331,6 +331,13 @@
             </div>
             <div class="modal-body">
               <div class="mb-3">
+                <select class="form-select" aria-label="Escolher a cidade">
+                  <option selected>Open this select menu</option>
+                  <option value="1">One</option>
+                  <option value="2">Two</option>
+                  <option value="3">Three</option>
+                </select>
+
                 <label for="imageInput" class="form-label"
                   >Selecionar imagem</label
                 >
@@ -367,15 +374,12 @@
                 ></textarea>
               </div>
             </div>
-            <div class="modal-footer">
-              <button type="submit" class="btn btn-success">Salvar</button>
-              <button
-                type="button"
-                class="btn btn-secondary"
-                data-bs-dismiss="modal"
-              >
-                Cancelar
-              </button>
+            <div class="modal-footer d-flex justify-content-center">
+              <div class="d-flex justify-content-center mt-md-4 mt-2">
+                <a href="order-status.html"><button type="submit" class="btn fw-semibold">
+                  Acompanhar meu carro
+                </button></a>
+              </div>
             </div>
           </form>
         </div>

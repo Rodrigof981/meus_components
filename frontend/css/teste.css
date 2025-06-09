@@ -96,6 +96,15 @@ button {
   color: var(--black);
 }
 
+.descricao-texto-manual {
+  font-family: "Exo", sans-serif;
+  font-size: 1.25rem;
+  font-weight: 400;
+  line-height: 1.6;
+  text-align: center;
+  color: var(--black);
+}
+
 .acessar {
   margin-top: -0.5rem;
   padding-top: 0rem;
@@ -124,6 +133,9 @@ button {
     width: 20px;
     height: auto;
   }
+  .icones-manual{
+  width: 3.5rem;
+}
 }
 
 @media (min-width: 768px) {
@@ -387,3 +399,12 @@ button {
 }
 
 /* configuração do pop-up */
+.modal-content {
+  padding: 2rem 2rem 2rem 2rem;
+}
+.titulo-modal {
+  font-family: "Exo", sans-serif;
+  font-size: calc(1.275rem + 0.3vw) !important;
+  font-weight: 700;
+  margin-bottom: 0;
+}

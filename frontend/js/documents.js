@@ -61,7 +61,7 @@ function renderInputs() {
   submitButtonContainer.innerHTML = "";
 
   const button = document.createElement("button");
-  button.className = "btn rounded-3 fs-4";
+  button.className = "btn";
   button.type = "button";
   button.id = "submitButton";
   button.innerHTML = "<strong>Salvar</strong>";

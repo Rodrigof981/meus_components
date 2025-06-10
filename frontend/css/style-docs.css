@@ -19,7 +19,6 @@
 
 /* Seu código vem aqui */
 body {
-  min-width: 320px;
   font-family: "Exo", sans-serif !important;
   background-color: var(--white);
   color: var(--black);
@@ -35,9 +34,9 @@ body {
   }
 
   #card {
-    margin-left: 2rem;
-    margin-right: 2rem;
-    margin-bottom: 2rem;
+    margin-left: 1rem;
+    margin-right: 1rem;
+    margin-bottom: 1rem;
   }
 
 #inputFileLabelRg,
@@ -46,8 +45,7 @@ body {
 #inputFileLabelCr,
 #inputFileLabelCa {
   background-color: #313131;
-  max-width: 30vw;
-  min-width: 20vw;
+  max-width: 100%;
 }
 }
 
@@ -58,6 +56,9 @@ body {
     justify-content: start;
   }
   #inputFileContainer {
+    width: 100%;
+  }
+  #cardBody {
     width: 100%;
   }
 }
@@ -106,4 +107,18 @@ body {
 
 #inputFileContainer h4 {
   font-weight: 600;
+}
+
+.btn {
+  background-color: var(--red);
+  color: var(--white);
+  width: 12rem;
+}
+
+.btn:hover {
+  background-color: var(--red);
+  color: var(--white) !important;
+}
+.card-body{
+  padding: 0;
 }

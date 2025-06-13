@@ -220,3 +220,216 @@ INSERT INTO HISTORICO_PEDIDO (id_historico_pedido, id_pedido, data_evento, descr
 -- Contrato - 1
 INSERT INTO CONTRATO (id_contrato, id_concessionaria, id_pedido, forma_pagamento, status_contrato, numero_contrato, data_inicio, data_termino, valor_total, data_assinatura, assinatura)
 VALUES (1, 1, 1, 'A_VISTA', 'Ativo', 1001, '2024-01-01', '2025-01-01', 51000, '2024-01-01 11:00:00', 'Assinatura 1');
+
+-- Contrato - 2
+INSERT INTO CONTRATO (id_contrato, id_concessionaria, id_pedido,
+                      forma_pagamento, status_contrato, numero_contrato,
+                      data_inicio, data_termino, valor_total,
+                      data_assinatura, assinatura)
+VALUES (2, 2, 3, 'FINANCIAMENTO', 'Ativo', 1002,
+        '2024-02-15', '2025-02-15', 70000,
+        '2024-02-15 09:30:00', 'Assinatura 2');
+
+-- Contrato - 3
+INSERT INTO CONTRATO (id_contrato, id_concessionaria, id_pedido,
+                      forma_pagamento, status_contrato, numero_contrato,
+                      data_inicio, data_termino, valor_total,
+                      data_assinatura, assinatura)
+VALUES (3, 3, 4, 'A_VISTA', 'Ativo', 1003,
+        '2024-03-20', '2025-03-20', 45000,
+        '2024-03-20 14:45:00', 'Assinatura 3');
+
+-- Contrato - 4
+INSERT INTO CONTRATO (id_contrato, id_concessionaria, id_pedido,
+                      forma_pagamento, status_contrato, numero_contrato,
+                      data_inicio, data_termino, valor_total,
+                      data_assinatura, assinatura)
+VALUES (4, 4, 2, 'A_VISTA', 'Inativo', 1004,
+        '2024-03-20', '2025-03-20', 45000,
+        '2024-03-20 14:45:00', 'Assinatura 4');
+
+-- Contrato - 5
+INSERT INTO CONTRATO (id_contrato, id_concessionaria, id_pedido,
+                      forma_pagamento, status_contrato, numero_contrato,
+                      data_inicio, data_termino, valor_total,
+                      data_assinatura, assinatura)
+VALUES (5, 5, 5, 'A_VISTA', 'Inativo', 1005,
+        '2024-03-20', '2025-03-20', 45000,
+        '2024-03-20 14:45:00', 'Assinatura 5');
+
+-- Histórico contrato - 1 a 5
+INSERT INTO HISTORICO_CONTRATO (id_historico_contrato, id_contrato,
+                                data_evento, descricao,
+                                status_antigo, status_novo) VALUES
+(1, 1, '2024-05-01 10:05:00', NULL, 'Contrato criado criado', 'Contrato esperando assinatura'),
+(2, 2, '2024-05-02 11:35:00', NULL, 'Contrato esperando assinatura', 'Contrato assinado pelo cliente.'),
+(3, 3, '2024-05-03 14:25:00', NULL, 'Contrato assinado pelo cliente.', 'Aguardando aprovação'),
+(4, 4, '2024-05-04 09:20:00', NULL, 'Aguardando aprovação', 'Em análise'),
+(5, 5, '2024-05-05 16:50:00', NULL, 'Em análise', 'Aprovado');
+
+-- Instituição financeira - 1
+INSERT INTO INSTITUICAO_FINANCEIRA (id_instituicao, nome_fantasia)
+VALUES (1, 'Banco Toyota');
+
+-- Instituição financeira - 2
+INSERT INTO INSTITUICAO_FINANCEIRA (id_instituicao, nome_fantasia)
+VALUES (2, 'Financeira Rápida');
+
+-- Instituição financeira - 3
+INSERT INTO INSTITUICAO_FINANCEIRA (id_instituicao, nome_fantasia)
+VALUES (3, 'Crédito Fácil S/A');
+
+-- Instituição financeira - 4
+INSERT INTO INSTITUICAO_FINANCEIRA (id_instituicao, nome_fantasia)
+VALUES (4, 'Santander');
+
+-- Instituição financeira - 5
+INSERT INTO INSTITUICAO_FINANCEIRA (id_instituicao, nome_fantasia)
+VALUES (5, 'Inter');
+
+-- Pagamento - À vista - 1
+INSERT INTO PAGAMENTO (id_pagamento, id_instituicao, id_pedido, tipo_pagamento) VALUES (1, 1, 1, 'A_VISTA');
+INSERT INTO A_VISTA (id_pagamento, desconto, status_a_vista) VALUES (1, 500.0, 'Pago');
+INSERT INTO HISTORICO_PAGAMENTO_VISTA (id_historico_pagamento, id_pagamento, data_evento, descricao, status_antigo, status_novo)
+VALUES (1, 1, '2024-01-02 14:00:00', 'Desc 2', 'Pendente', 'Pago');
+
+-- Pagamento - À vista - 2
+INSERT INTO PAGAMENTO (id_pagamento, id_instituicao, id_pedido, tipo_pagamento)
+VALUES (2, 2, 2, 'A_VISTA');
+INSERT INTO A_VISTA (id_pagamento, desconto, status_a_vista)
+VALUES (2, 700.0, 'Pendente');
+INSERT INTO HISTORICO_PAGAMENTO_VISTA
+(id_historico_pagamento, id_pagamento, data_evento,
+ descricao, status_antigo, status_novo)
+VALUES
+  (2, 2, '2024-03-22 11:30:00',
+   'Pagamento confirmado pelo banco.', 'Pendente', 'Pago');
+
+-- Pagamento - Financiamento - 1
+INSERT INTO PAGAMENTO (id_pagamento, id_instituicao, id_pedido, tipo_pagamento) VALUES (3, 3, 3, 'FINANCIAMENTO');
+INSERT INTO FINANCIAMENTO (id_pagamento, quantidade_parcela, valor_total_parcela, juros, garantia, data_inicio, data_conclusao, status_financiamento)
+VALUES (3, 12, 60000.0, 0.05, 'Carro', '2024-01-01', '2025-01-01', 'Em andamento');
+INSERT INTO PARCELA_INDIVIDUAL (id_parcela, id_pagamento, valor_parcela, data_pagamento, status_parcela)
+VALUES (3, 3, 5000.0, '2024-02-01 10:00:00', 'Pendente');
+INSERT INTO HISTORICO_PAGAMENTO_FINANCIAMENTO 
+(id_historico_pagamento, id_pagamento, data_evento, descricao, status_antigo, status_novo) VALUES
+(3, 3, '2024-02-05 12:00:00', 'Parcela 1 paga', 'Pendente', 'Pago'),
+(4, 3, '2024-03-05 12:00:00', 'Parcela 2 pendente', 'Pago', 'Pendente');
+
+-- Pagamento - Financiamento - 2
+INSERT INTO PAGAMENTO (id_pagamento, id_instituicao, id_pedido, tipo_pagamento)
+VALUES (4, 1, 4, 'FINANCIAMENTO');
+INSERT INTO FINANCIAMENTO (id_pagamento, quantidade_parcela, valor_total_parcela,
+                           juros, garantia, data_inicio, data_conclusao,
+                           status_financiamento)
+VALUES (4, 24, 72000.0, 0.06, 'Veículo', '2024-02-15', '2026-02-15',
+        'Em andamento');
+INSERT INTO PARCELA_INDIVIDUAL (id_parcela, id_pagamento, valor_parcela,
+                                data_pagamento, status_parcela)
+VALUES (2, 4, 3000.0, '2024-03-15 10:00:00', 'Pendente');
+INSERT INTO HISTORICO_PAGAMENTO_FINANCIAMENTO
+(id_historico_pagamento, id_pagamento, data_evento,
+ descricao, status_antigo, status_novo)
+VALUES
+  (5, 4, '2024-03-15 12:00:00', 'Parcela 1 paga',      'Pendente', 'Pago'),
+  (6, 4, '2024-04-15 12:00:00', 'Parcela 2 pendente',  'Pago',     'Pendente');
+
+-- Telefone - Pessoa Física - 1
+INSERT INTO TELEFONE (id_telefone, telefone, tipo_telefone, id_entidade, tipo_entidade)
+VALUES (1, 11999990001, 'Celular', 1, 'PESSOA_FISICA');
+
+-- Telefone - Pessoa Física - 2
+INSERT INTO TELEFONE (id_telefone, telefone, tipo_telefone, id_entidade, tipo_entidade)
+VALUES (2, 11999990002, 'Residencial', 2, 'PESSOA_FISICA');
+
+-- Telefone - Pessoa Física - 3
+INSERT INTO TELEFONE (id_telefone, telefone, tipo_telefone, id_entidade, tipo_entidade)
+VALUES (3, 11999990003, 'Celular', 3, 'PESSOA_FISICA');
+
+-- Telefone - Pessoa Física - 4
+INSERT INTO TELEFONE (id_telefone, telefone, tipo_telefone, id_entidade, tipo_entidade)
+VALUES (4, 11944440002, 'Residencial', 4, 'PESSOA_FISICA');
+
+-- Telefone - Pessoa Física - 5
+INSERT INTO TELEFONE (id_telefone, telefone, tipo_telefone, id_entidade, tipo_entidade)
+VALUES (5, 11991110003, 'Celular', 5, 'PESSOA_FISICA');
+
+-- Telefone - Pessoa Jurídica - 1
+INSERT INTO TELEFONE (id_telefone, telefone, tipo_telefone, id_entidade, tipo_entidade)
+VALUES (6, 1133330004, 'Comercial', 4, 'PESSOA_JURIDICA');
+
+-- Telefone - Pessoa Jurídica - 2
+INSERT INTO TELEFONE (id_telefone, telefone, tipo_telefone, id_entidade, tipo_entidade)
+VALUES (7, 1133330005, 'Comercial', 5, 'PESSOA_JURIDICA');
+
+-- Telefone - Pessoa Jurídica - 3
+INSERT INTO TELEFONE (id_telefone, telefone, tipo_telefone, id_entidade, tipo_entidade)
+VALUES (8, 1333330004, 'Comercial', 2, 'PESSOA_JURIDICA');
+
+-- Telefone - Pessoa Jurídica - 4
+INSERT INTO TELEFONE (id_telefone, telefone, tipo_telefone, id_entidade, tipo_entidade)
+VALUES (9, 55133330005, 'Comercial', 3, 'PESSOA_JURIDICA');
+
+-- Telefone - Pessoa Jurídica - 5
+INSERT INTO TELEFONE (id_telefone, telefone, tipo_telefone, id_entidade, tipo_entidade)
+VALUES (10, 5515464330005, 'Comercial', 3, 'PESSOA_JURIDICA');
+
+-- Telefone - Concessionária - 1
+INSERT INTO TELEFONE (id_telefone, telefone, tipo_telefone, id_entidade, tipo_entidade)
+VALUES (26, 1130001001, 'Comercial', 1, 'CONCESSIONARIA');
+
+-- Telefone - Concessionária - 2
+INSERT INTO TELEFONE (id_telefone, telefone, tipo_telefone, id_entidade, tipo_entidade)
+VALUES (27, 1130001002, 'Comercial', 2, 'CONCESSIONARIA');
+
+-- Telefone - Concessionária - 3
+INSERT INTO TELEFONE (id_telefone, telefone, tipo_telefone, id_entidade, tipo_entidade)
+VALUES (28, 1130001003, 'Comercial', 3, 'CONCESSIONARIA');
+
+-- Telefone - Concessionária - 4
+INSERT INTO TELEFONE (id_telefone, telefone, tipo_telefone, id_entidade, tipo_entidade)
+VALUES (29, 1130001004, 'Comercial', 4, 'CONCESSIONARIA');
+
+-- Telefone - Concessionária - 5
+INSERT INTO TELEFONE (id_telefone, telefone, tipo_telefone, id_entidade, tipo_entidade)
+VALUES (30, 1130001005, 'Comercial', 5, 'CONCESSIONARIA');
+
+-- Endereço - Pessoa Física - 1
+INSERT INTO ENDERECO (id_endereco, bairro, numero, complemento, cidade, rua, cep, estado, pais, tipo_endereco, status_endereco, id_entidade, tipo_entidade)
+VALUES (1, 'Centro', 101, 'Apto 1', 'São Paulo', 'Rua A', '01000-000', 'SP', 'Brasil', 'Residencial', 'Ativo', 1, 'PESSOA_FISICA');
+
+-- Endereço - Pessoa Física - 2
+INSERT INTO ENDERECO (id_endereco, bairro, numero, complemento, cidade, rua, cep, estado, pais, tipo_endereco, status_endereco, id_entidade, tipo_entidade)
+VALUES (2, 'Bela Vista', 202, NULL, 'São Paulo', 'Rua B', '01001-001', 'SP', 'Brasil', 'Residencial', 'Ativo', 2, 'PESSOA_FISICA');
+
+-- Endereço - Pessoa Física - 3
+INSERT INTO ENDERECO (id_endereco, bairro, numero, complemento, cidade, rua, cep, estado, pais, tipo_endereco, status_endereco, id_entidade, tipo_entidade)
+VALUES (3, 'Moema', 303, 'Bloco C', 'São Paulo', 'Rua C', '01002-002', 'SP', 'Brasil', 'Residencial', 'Ativo', 3, 'PESSOA_FISICA');
+
+-- Endereço - Pessoa Jurídica - 1
+INSERT INTO ENDERECO (id_endereco, bairro, numero, complemento, cidade, rua, cep, estado, pais, tipo_endereco, status_endereco, id_entidade, tipo_entidade)
+VALUES (4, 'Centro', 1000, 'Sala 10', 'Campinas', 'Av. Empresarial', '13000-000', 'SP', 'Brasil', 'Comercial', 'Ativo', 4, 'PESSOA_JURIDICA');
+
+-- Endereço - Pessoa Jurídica - 2
+INSERT INTO ENDERECO (id_endereco, bairro, numero, complemento, cidade, rua, cep, estado, pais, tipo_endereco, status_endereco, id_entidade, tipo_entidade)
+VALUES (5, 'Jardins', 2000, NULL, 'Campinas', 'Rua Industrial', '13001-001', 'SP', 'Brasil', 'Comercial', 'Ativo', 5, 'PESSOA_JURIDICA');
+
+-- Endereço - Concessionária - 1
+INSERT INTO ENDERECO (id_endereco, bairro, numero, complemento, cidade, rua, cep, estado, pais, tipo_endereco, status_endereco, id_entidade, tipo_entidade)
+VALUES (6, 'Vila Nova', 111, NULL, 'São Paulo', 'Rua X', '05000-000', 'SP', 'Brasil', 'Comercial', 'Ativo', 1, 'CONCESSIONARIA');
+
+-- Endereço - Concessionária - 2
+INSERT INTO ENDERECO (id_endereco, bairro, numero, complemento, cidade, rua, cep, estado, pais, tipo_endereco, status_endereco, id_entidade, tipo_entidade)
+VALUES (7, 'Aclimação', 222, 'Piso 1', 'São Paulo', 'Rua Y', '05001-001', 'SP', 'Brasil', 'Comercial', 'Ativo', 2, 'CONCESSIONARIA');
+
+-- Endereço - Concessionária - 3
+INSERT INTO ENDERECO (id_endereco, bairro, numero, complemento, cidade, rua, cep, estado, pais, tipo_endereco, status_endereco, id_entidade, tipo_entidade)
+VALUES (8, 'Liberdade', 333, NULL, 'São Paulo', 'Rua Z', '05002-002', 'SP', 'Brasil', 'Comercial', 'Ativo', 3, 'CONCESSIONARIA');
+
+-- Endereço - Concessionária - 4
+INSERT INTO ENDERECO (id_endereco, bairro, numero, complemento, cidade, rua, cep, estado, pais, tipo_endereco, status_endereco, id_entidade, tipo_entidade)
+VALUES (9, 'Santana', 444, NULL, 'Guarulhos', 'Av. Norte', '07000-000', 'SP', 'Brasil', 'Comercial', 'Ativo', 4, 'CONCESSIONARIA');
+
+-- Endereço - Concessionária - 5
+INSERT INTO ENDERECO (id_endereco, bairro, numero, complemento, cidade, rua, cep, estado, pais, tipo_endereco, status_endereco, id_entidade, tipo_entidade)
+VALUES (10, 'Pirituba', 555, NULL, 'São Paulo', 'Av. Oeste', '07001-001', 'SP', 'Brasil', 'Comercial', 'Ativo', 5, 'CONCESSIONARIA');

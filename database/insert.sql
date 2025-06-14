@@ -117,31 +117,31 @@ VALUES (15, 'empresa5pf@exemplo.com', 5, 'PESSOA_JURIDICA');
 INSERT INTO CONCESSIONARIA (id_concessionaria, nome_concessionaria) 
 VALUES (1, 'Concessionária 1');
 INSERT INTO EMAIL (id_email, email, id_entidade, tipo_entidade)
-VALUES (6, 'contato@concessionaria6.com', 1, 'CONCESSIONARIA');
+VALUES (6, 'contato@concessionaria1.com', 1, 'CONCESSIONARIA');
 
 -- Concessionária - 2
 INSERT INTO CONCESSIONARIA (id_concessionaria, nome_concessionaria) 
 VALUES (2, 'Concessionária 2');
 INSERT INTO EMAIL (id_email, email, id_entidade, tipo_entidade)
-VALUES (7, 'contato@concessionaria7.com', 2, 'CONCESSIONARIA');
+VALUES (7, 'contato@concessionaria2.com', 2, 'CONCESSIONARIA');
 
 -- Concessionária - 3
 INSERT INTO CONCESSIONARIA (id_concessionaria, nome_concessionaria) 
 VALUES (3, 'Concessionária 3');
 INSERT INTO EMAIL (id_email, email, id_entidade, tipo_entidade)
-VALUES (8, 'contato@concessionaria8.com', 3, 'CONCESSIONARIA');
+VALUES (8, 'contato@concessionaria3.com', 3, 'CONCESSIONARIA');
 
 -- Concessionária - 4
 INSERT INTO CONCESSIONARIA (id_concessionaria, nome_concessionaria) 
 VALUES (4, 'Concessionária 4');
 INSERT INTO EMAIL (id_email, email, id_entidade, tipo_entidade)
-VALUES (9, 'contato@concessionaria9.com', 4, 'CONCESSIONARIA');
+VALUES (9, 'contato@concessionaria4.com', 4, 'CONCESSIONARIA');
 
 -- Concessionária - 5
 INSERT INTO CONCESSIONARIA (id_concessionaria, nome_concessionaria) 
 VALUES (5, 'Concessionária 5');
 INSERT INTO EMAIL (id_email, email, id_entidade, tipo_entidade)
-VALUES (10, 'contato@concessionaria10.com', 5, 'CONCESSIONARIA');
+VALUES (10, 'contato@concessionaria5.com', 5, 'CONCESSIONARIA');
 
 -- Vendedor - 1
 INSERT INTO VENDEDOR (id_vendedor, id_concessionaria, nome_vendedor, cpf_vendedor) 
@@ -193,13 +193,21 @@ VALUES (4, 4, 2020, 'Azul', 45000.00, 'CHASSI4XYZ', 'Descrição 4');
 INSERT INTO VEICULO (id_veiculo, id_modelo, ano, cor, valor_mercado, chassi, descricao)
 VALUES (5, 5, 2021, 'Vermelho', 55000.00, 'CHASSI5XYZ', 'Descrição 5');
 
+-- Associativa entre Veículo e Acessório - 1 a 5
+INSERT INTO VEICULO_ACESSORIO (id_veiculo, id_acessorio) VALUES
+(1, 1),
+(2, 2),
+(3, 3),
+(4, 4),
+(5, 5);
+
 -- Pedidos - 1 a 5
-INSERT INTO PEDIDO (id_pedido, id_cliente, id_concessionaria, data_registro, status_pedido) VALUES
-(1, 1, 1, '2024-05-01 10:00:00', 'Em análise'),
-(2, 1, 1, '2024-05-02 11:30:00', 'Aprovado'),
-(3, 2, 2, '2024-05-03 14:20:00', 'Em produção'),
-(4, 3, 3, '2024-05-04 09:15:00', 'Entregue'),
-(5, 4, 1, '2024-05-05 16:45:00', 'Cancelado');
+INSERT INTO PEDIDO (id_pedido, id_cliente, id_veiculo, id_concessionaria, data_registro, status_pedido) VALUES
+(1, 1, 1, 1, '2024-05-01 10:00:00', 'Em análise'),
+(2, 1, 1, 2, '2024-05-02 11:30:00', 'Aprovado'),
+(3, 2, 2, 3, '2024-05-03 14:20:00', 'Em produção'),
+(4, 3, 3, 4, '2024-05-04 09:15:00', 'Entregue'),
+(5, 4, 1, 5, '2024-05-05 16:45:00', 'Em produção');
 
 -- Associativa entre Vendedores e Pedidos - 1 a 5
 INSERT INTO PEDIDO_VENDEDOR (id_pedido, id_vendedor) VALUES
@@ -218,12 +226,12 @@ INSERT INTO HISTORICO_PEDIDO (id_historico_pedido, id_pedido, data_evento, descr
 (5, 5, '2024-05-05 16:50:00', 'Pedido cancelado', 'Em análise', 'Cancelado');
 
 -- Contrato - 1
-INSERT INTO CONTRATO (id_contrato, id_concessionaria, id_pedido, forma_pagamento, status_contrato, numero_contrato, data_inicio, data_termino, valor_total, data_assinatura, assinatura)
+INSERT INTO CONTRATO (id_contrato, id_concessionaria, id_pedido, tipo_pagamento, status_contrato, numero_contrato, data_inicio, data_termino, valor_total, data_assinatura, assinatura)
 VALUES (1, 1, 1, 'A_VISTA', 'Ativo', 1001, '2024-01-01', '2025-01-01', 51000, '2024-01-01 11:00:00', 'Assinatura 1');
 
 -- Contrato - 2
 INSERT INTO CONTRATO (id_contrato, id_concessionaria, id_pedido,
-                      forma_pagamento, status_contrato, numero_contrato,
+                      tipo_pagamento, status_contrato, numero_contrato,
                       data_inicio, data_termino, valor_total,
                       data_assinatura, assinatura)
 VALUES (2, 2, 3, 'FINANCIAMENTO', 'Ativo', 1002,
@@ -232,7 +240,7 @@ VALUES (2, 2, 3, 'FINANCIAMENTO', 'Ativo', 1002,
 
 -- Contrato - 3
 INSERT INTO CONTRATO (id_contrato, id_concessionaria, id_pedido,
-                      forma_pagamento, status_contrato, numero_contrato,
+                      tipo_pagamento, status_contrato, numero_contrato,
                       data_inicio, data_termino, valor_total,
                       data_assinatura, assinatura)
 VALUES (3, 3, 4, 'A_VISTA', 'Ativo', 1003,
@@ -241,16 +249,16 @@ VALUES (3, 3, 4, 'A_VISTA', 'Ativo', 1003,
 
 -- Contrato - 4
 INSERT INTO CONTRATO (id_contrato, id_concessionaria, id_pedido,
-                      forma_pagamento, status_contrato, numero_contrato,
+                      tipo_pagamento, status_contrato, numero_contrato,
                       data_inicio, data_termino, valor_total,
                       data_assinatura, assinatura)
 VALUES (4, 4, 2, 'A_VISTA', 'Inativo', 1004,
-        '2024-03-20', '2025-03-20', 45000,
-        '2024-03-20 14:45:00', 'Assinatura 4');
+        '2025-04-05', '2025-04-30', 45000,
+        '2025-02-13 10:56:00', 'Assinatura 4');
 
 -- Contrato - 5
 INSERT INTO CONTRATO (id_contrato, id_concessionaria, id_pedido,
-                      forma_pagamento, status_contrato, numero_contrato,
+                      tipo_pagamento, status_contrato, numero_contrato,
                       data_inicio, data_termino, valor_total,
                       data_assinatura, assinatura)
 VALUES (5, 5, 5, 'A_VISTA', 'Inativo', 1005,
@@ -288,14 +296,14 @@ INSERT INTO INSTITUICAO_FINANCEIRA (id_instituicao, nome_fantasia)
 VALUES (5, 'Inter');
 
 -- Pagamento - À vista - 1
-INSERT INTO PAGAMENTO (id_pagamento, id_instituicao, id_pedido, tipo_pagamento) VALUES (1, 1, 1, 'A_VISTA');
+INSERT INTO PAGAMENTO (id_pagamento, id_instituicao, id_pedido, tipo_pagamento) VALUES (1, 1, 1, 'avista');
 INSERT INTO A_VISTA (id_pagamento, desconto, status_a_vista) VALUES (1, 500.0, 'Pago');
 INSERT INTO HISTORICO_PAGAMENTO_VISTA (id_historico_pagamento, id_pagamento, data_evento, descricao, status_antigo, status_novo)
 VALUES (1, 1, '2024-01-02 14:00:00', 'Desc 2', 'Pendente', 'Pago');
 
 -- Pagamento - À vista - 2
 INSERT INTO PAGAMENTO (id_pagamento, id_instituicao, id_pedido, tipo_pagamento)
-VALUES (2, 2, 2, 'A_VISTA');
+VALUES (2, 2, 2, 'avista');
 INSERT INTO A_VISTA (id_pagamento, desconto, status_a_vista)
 VALUES (2, 700.0, 'Pendente');
 INSERT INTO HISTORICO_PAGAMENTO_VISTA
@@ -306,7 +314,7 @@ VALUES
    'Pagamento confirmado pelo banco.', 'Pendente', 'Pago');
 
 -- Pagamento - Financiamento - 1
-INSERT INTO PAGAMENTO (id_pagamento, id_instituicao, id_pedido, tipo_pagamento) VALUES (3, 3, 3, 'FINANCIAMENTO');
+INSERT INTO PAGAMENTO (id_pagamento, id_instituicao, id_pedido, tipo_pagamento) VALUES (3, 3, 3, 'financiamento');
 INSERT INTO FINANCIAMENTO (id_pagamento, quantidade_parcela, valor_total_parcela, juros, garantia, data_inicio, data_conclusao, status_financiamento)
 VALUES (3, 12, 60000.0, 0.05, 'Carro', '2024-01-01', '2025-01-01', 'Em andamento');
 INSERT INTO PARCELA_INDIVIDUAL (id_parcela, id_pagamento, valor_parcela, data_pagamento, status_parcela)
@@ -318,7 +326,7 @@ INSERT INTO HISTORICO_PAGAMENTO_FINANCIAMENTO
 
 -- Pagamento - Financiamento - 2
 INSERT INTO PAGAMENTO (id_pagamento, id_instituicao, id_pedido, tipo_pagamento)
-VALUES (4, 1, 4, 'FINANCIAMENTO');
+VALUES (4, 1, 4, 'financiamento');
 INSERT INTO FINANCIAMENTO (id_pagamento, quantidade_parcela, valor_total_parcela,
                            juros, garantia, data_inicio, data_conclusao,
                            status_financiamento)
@@ -433,3 +441,66 @@ VALUES (9, 'Santana', 444, NULL, 'Guarulhos', 'Av. Norte', '07000-000', 'SP', 'B
 -- Endereço - Concessionária - 5
 INSERT INTO ENDERECO (id_endereco, bairro, numero, complemento, cidade, rua, cep, estado, pais, tipo_endereco, status_endereco, id_entidade, tipo_entidade)
 VALUES (10, 'Pirituba', 555, NULL, 'São Paulo', 'Av. Oeste', '07001-001', 'SP', 'Brasil', 'Comercial', 'Ativo', 5, 'CONCESSIONARIA');
+
+-- Imagem - Vermelho - 1
+INSERT INTO IMAGEM (descricao, ordem, imagem)
+VALUES (
+  'Veículo vermelho',
+  1,
+  decode(
+    'iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR4nGNgYAAAAAMAASsJTYQAAAAASUVORK5CYII=',
+    'base64'
+  )
+);
+
+-- Imagem - Azul - 2
+INSERT INTO IMAGEM (descricao, ordem, imagem)
+VALUES (
+  'Veículo azul',
+  2,
+  decode(
+    'iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR4nGNgYAAAAAMAASsJTYQAAAAASUVORK5CYII=',
+    'base64'
+  )
+);
+
+-- Imagem - Branco - 3
+INSERT INTO IMAGEM (descricao, ordem, imagem)
+VALUES (
+  'Veículo branco',
+  2,
+  decode(
+    'iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR4nGNgYAAAAAMAASsJTYQAAAAASUVORK5CYII=',
+    'base64'
+  )
+);
+
+-- Imagem - Preto - 4
+INSERT INTO IMAGEM (descricao, ordem, imagem)
+VALUES (
+  'Veículo preto',
+  3,
+  decode(
+    'iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR4nGNgYAAAAAMAASsJTYQAAAAASUVORK5CYII=',
+    'base64'
+  )
+);
+
+-- Imagem - Prata - 5
+INSERT INTO IMAGEM (descricao, ordem, imagem)
+VALUES (
+  'Veículo prata',
+  1,
+  decode(
+    'iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR4nGNgYAAAAAMAASsJTYQAAAAASUVORK5CYII=',
+    'base64'
+  )
+);
+
+-- Associativa entre Veículo e Imagem - 1 a 5
+INSERT INTO VEICULO_IMAGEM (id_veiculo, id_imagem) VALUES
+(1, 1),  -- Veículo vermelho
+(2, 2),  -- Veículo azul
+(3, 3),  -- Veículo branco
+(4, 4),  -- Veículo preto
+(5, 5);  -- Veículo prata

@@ -7,7 +7,6 @@ erDiagram
     CLIENTE ||--|| PESSOA_FISICA : é
     CLIENTE ||--|| PESSOA_JURIDICA : é
     CLIENTE ||--o{ PEDIDO : tem
-    CLIENTE ||--|| PAGAMENTO : depende
     CLIENTE ||--|{ TELEFONE : tem
     CLIENTE ||--|{ EMAIL : tem
     CLIENTE ||--|{ ENDERECO : tem
@@ -23,11 +22,10 @@ erDiagram
 
     PAGAMENTO ||--|| FINANCIAMENTO : é
     PAGAMENTO ||--|| A_VISTA : é
+    PAGAMENTO ||--|| INSTITUICAO_FINANCEIRA : depende
 
     A_VISTA ||--|{ HISTORICO_PAGAMENTO_VISTA : tem
-    A_VISTA || -- || INSTITUICAO_FINANCEIRA : depende
 
-    FINANCIAMENTO ||--|| INSTITUICAO_FINANCEIRA : depende
     FINANCIAMENTO ||--|{ PARCELA_INDIVIDUAL : compõe
     FINANCIAMENTO ||--|{ HISTORICO_PAGAMENTO_FINANCIAMENTO : tem
 

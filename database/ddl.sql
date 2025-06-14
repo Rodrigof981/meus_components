@@ -36,10 +36,31 @@ CREATE TABLE vendedor (
     id_concessionaria INT REFERENCES concessionaria(id_concessionaria)
 );
 
+-- modelo
+CREATE TABLE modelo (
+    id_modelo SERIAL PRIMARY KEY,
+    versao_modelo VARCHAR(100),
+    potencia_modelo VARCHAR(100),
+    tipo_modelo VARCHAR(100),
+    nome_modelo VARCHAR(100) UNIQUE NOT NULL
+);
+
+-- veiculo
+CREATE TABLE veiculo (
+    id_veiculo SERIAL PRIMARY KEY,
+    id_modelo INT REFERENCES modelo(id_modelo) ON DELETE CASCADE,
+    ano INT,
+    cor VARCHAR(50),
+    valor_mercado NUMERIC,
+    chassi VARCHAR(50) UNIQUE NOT NULL,
+    descricao TEXT
+);
+
 -- pedido
 CREATE TABLE pedido (
     id_pedido SERIAL PRIMARY KEY,
     id_cliente INT REFERENCES cliente(id_cliente) ON DELETE CASCADE,
+    id_veiculo INT REFERENCES veiculo(id_veiculo) ON DELETE CASCADE,
     id_concessionaria INT REFERENCES concessionaria(id_concessionaria),
     data_registro TIMESTAMP NOT NULL,
     status_pedido VARCHAR(50) NOT NULL
@@ -67,12 +88,12 @@ CREATE TABLE contrato (
     id_contrato SERIAL PRIMARY KEY,
     id_concessionaria INT REFERENCES concessionaria(id_concessionaria),
     id_pedido INT REFERENCES pedido(id_pedido) ON DELETE CASCADE,
-    forma_pagamento VARCHAR(100) NOT NULL,
+    tipo_pagamento VARCHAR(100) NOT NULL,
     status_contrato VARCHAR(50) NOT NULL,
     numero_contrato INT UNIQUE NOT NULL,
     data_inicio DATE,
     data_termino DATE,
-    valor_total MONEY NOT NULL,
+    valor_total NUMERIC NOT NULL,
     data_assinatura TIMESTAMP,
     assinatura VARCHAR(255)
 );
@@ -97,14 +118,15 @@ CREATE TABLE instituicao_financeira (
 CREATE TABLE pagamento (
    id_pagamento SERIAL PRIMARY KEY,
    id_instituicao INT REFERENCES instituicao_financeira(id_instituicao),
-    id_pedido INT REFERENCES pedido(id_pedido) ON DELETE CASCADE,
-    tipo_pagamento VARCHAR(50) NOT NULL
+   id_pedido INT REFERENCES pedido(id_pedido) ON DELETE CASCADE,
+   tipo_pagamento VARCHAR(50) NOT NULL,
+   CHECK (tipo_pagamento IN ('avista', 'financiamento'))
 );
 
 -- a_vista
 CREATE TABLE a_vista (
     id_pagamento INT PRIMARY KEY REFERENCES pagamento(id_pagamento) ON DELETE CASCADE,
-    desconto MONEY,
+    desconto NUMERIC,
     status_a_vista VARCHAR(50)
 );
 
@@ -122,8 +144,8 @@ CREATE TABLE historico_pagamento_vista (
 CREATE TABLE financiamento (
     id_pagamento INT PRIMARY KEY REFERENCES pagamento(id_pagamento) ON DELETE CASCADE,
     quantidade_parcela INT,
-    valor_total_parcela MONEY,
-    juros REAL,
+    valor_total_parcela NUMERIC,
+    juros NUMERIC,
     garantia VARCHAR(255),
     data_inicio DATE,
     data_conclusao DATE,
@@ -144,7 +166,7 @@ CREATE TABLE historico_pagamento_financiamento (
 CREATE TABLE parcela_individual (
     id_parcela SERIAL PRIMARY KEY,
     id_pagamento INT REFERENCES financiamento(id_pagamento) ON DELETE CASCADE,
-    valor_parcela MONEY NOT NULL,
+    valor_parcela NUMERIC NOT NULL,
     data_pagamento TIMESTAMP,
     status_parcela VARCHAR(50)
 );
@@ -169,7 +191,7 @@ CREATE TABLE endereco (
 -- telefone
 CREATE TABLE telefone (
     id_telefone SERIAL PRIMARY KEY,
-    telefone BIGINT NOT NULL,
+    telefone BIGINT UNIQUE NOT NULL,
     tipo_telefone VARCHAR(50),
     id_entidade INT NOT NULL,
     tipo_entidade VARCHAR(50) NOT NULL
@@ -178,37 +200,17 @@ CREATE TABLE telefone (
 -- email
 CREATE TABLE email (
     id_email SERIAL PRIMARY KEY,
-    email VARCHAR(255) NOT NULL,
+    email VARCHAR(255) UNIQUE NOT NULL,
     id_entidade INT NOT NULL,
     tipo_entidade VARCHAR(50) NOT NULL
-);
-
--- modelo
-CREATE TABLE modelo (
-    id_modelo SERIAL PRIMARY KEY,
-    versao_modelo VARCHAR(100),
-    potencia_modelo VARCHAR(100),
-    tipo_modelo VARCHAR(100),
-    nome_modelo VARCHAR(100) NOT NULL
-);
-
--- veiculo
-CREATE TABLE veiculo (
-    id_veiculo SERIAL PRIMARY KEY,
-    id_modelo INT REFERENCES modelo(id_modelo) ON DELETE CASCADE,
-    ano INT,
-    cor VARCHAR(50),
-    valor_mercado MONEY,
-    chassi VARCHAR(50) UNIQUE NOT NULL,
-    descricao TEXT
 );
 
 -- imagem
 CREATE TABLE imagem (
     id_imagem SERIAL PRIMARY KEY,
-    imagem BYTEA,
     descricao TEXT,
-    ordem INT
+    ordem INT,
+    imagem BYTEA
 );
 
 -- veiculo_imagem
@@ -223,7 +225,7 @@ CREATE TABLE acessorio (
     id_acessorio SERIAL PRIMARY KEY,
     nome_acessorio VARCHAR(100) NOT NULL,
     tipo_acessorio VARCHAR(100),
-    valor_acessorio MONEY
+    valor_acessorio NUMERIC
 );
 
 -- veiculo_acessorio
@@ -243,7 +245,7 @@ CREATE TABLE acessorio_modelo (
 -- ficha_tecnica
 CREATE TABLE ficha_tecnica (
     id_ficha_tecnica SERIAL PRIMARY KEY,
-    id_modelo INT REFERENCES modelo(id_modelo),
+    id_modelo INT REFERENCES modelo(id_modelo) ON DELETE CASCADE,
     personalizacao TEXT,
     performance TEXT,
     design TEXT,

@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+/* Paleta de cores */
+:root {
+  --white: #ffffff;
+  --black: #020202;
+}
+
+/* Fontes */
+@theme inline {
+  --font-primary: var(--font-exo);
+  --font-secondary: var(--font-exo2);
+  --color-red: #d92027;
+  --color-light-gray: #f2f2f2;
+  --color-gray: #cfcfcf;
+  --color-dark-gray: #585958;
+  --color-white: #ffffff;
+  --color-black: #020202;
+  --color-transparent-black: rgba(0, 0, 0, 0.8);
+  --color-transparent-black-alt: rgba(0, 0, 0, 0);
+  --color-green: #2eae80;
+}
+
+/* Configuração padrão */
+body {
+  background-color: var(--white);
+  color: var(--black);
+}

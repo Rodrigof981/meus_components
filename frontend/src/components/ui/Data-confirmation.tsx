@@ -1,69 +1,53 @@
 "use client";
-import React, { useId } from "react";
+import Accordion, { AccordionItem } from "@/components/ui/Technical-accordion";
+import { FaCar, FaTachometerAlt, FaShieldAlt, FaWifi, FaRuler } from "react-icons/fa";
 
-interface CheckboxProps {
-  checked: boolean;
-  onChange: (checked: boolean) => void;
-  label?: string;
-  id?: string;
-  className?: string;
-}
-
-export default function Checkbox({
-  checked,
-  onChange,
-  label,
-  id,
-  className = "",
-}: CheckboxProps) {
-  const reactId = useId();
-  const htmlId = id || `checkbox-${reactId}`;
+export default function Page() {
+  const items: AccordionItem[] = [
+    {
+      id: "personalizacao",
+      title: "Personalização",
+      icon: <FaCar className="text-black w-4 h-4" />,
+      content: (
+        <div className="text-sm text-gray-700 space-y-1">
+          <p><strong>Modelo:</strong> Corolla Altis Premium</p>
+          <p><strong>Versão:</strong> Maio de 2025</p>
+          <p><strong>Cor:</strong> Preto Eclipse</p>
+        </div>
+      ),
+    },
+    {
+      id: "performance",
+      title: "Performance",
+      icon: <FaTachometerAlt className="text-black w-4 h-4" />,
+      content: <p className="text-sm text-gray-700">Motor híbrido 1.8L com câmbio CVT.</p>,
+    },
+    {
+      id: "seguranca",
+      title: "Segurança",
+      icon: <FaShieldAlt className="text-black w-4 h-4" />,
+      content: <p className="text-sm text-gray-700">7 airbags, controle de estabilidade e tração.</p>,
+    },
+    {
+      id: "tecnologia",
+      title: "Tecnologia",
+      icon: <FaWifi className="text-black w-4 h-4" />,
+      content: <p className="text-sm text-gray-700">Central multimídia com Android Auto e Apple CarPlay.</p>,
+    },
+    {
+      id: "design",
+      title: "Design",
+      icon: <FaRuler className="text-black w-4 h-4" />,
+      content: <p className="text-sm text-gray-700">Acabamento premium e rodas de liga leve.</p>,
+    },
+  ];
 
   return (
-    <div className={`flex items-center space-x-2 ${className}`}>
-      {/* Caixinha do checkbox */}
-      <div className="relative cursor-pointer">
-        <input
-          type="checkbox"
-          id={htmlId}
-          checked={checked}
-          onChange={(e) => onChange(e.target.checked)}
-          className="sr-only"
-        />
-        <label
-          htmlFor={htmlId}
-          className={`
-            flex items-center justify-center w-5 h-5 border-2 rounded-none
-            transition-all duration-200
-            ${checked ? "bg-red-600 border-red-600" : "bg-gray-100 border-gray-300"}
-            hover:border-red-500
-            cursor-pointer
-          `}
-        >
-          {checked && (
-            <svg
-              className="w-3 h-3 text-white"
-              fill="none"
-              stroke="currentColor"
-              viewBox="0 0 24 24"
-            >
-              <path
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                strokeWidth={3}
-                d="M5 13l4 4L19 7"
-              />
-            </svg>
-          )}
-        </label>
+    <main className="flex flex-col md:flex-row items-center justify-center gap-6 py-10 px-4 bg-white">
+      <div className="text-center md:text-left">
+        <h2 className="text-2xl font-bold mb-4 text-black">Ficha técnica</h2>
+        <Accordion items={items} />
       </div>
-
-      {/* Texto do label — sem cursor-pointer */}
-      {label && (
-        <span className="text-sm font-medium text-gray-700 select-none">
-          {label}
-        </span>
-      )}
-    </div>
+    </main>
   );
 }
